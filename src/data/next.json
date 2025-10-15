@@ -1,0 +1,371 @@
+{
+  "topic": "NEXT",
+  "concepts": [
+    {
+      "topicID": 1,
+      "head": "Introduction to Next.js",
+      "title": "What is Next.js?",
+      "notes": [
+        {
+          "type": "numbers",
+          "list": [
+            "It is a React framework.",
+            "Used for building full-stack React applications.",
+            "Helps create highly interactive frontend applications connected to backend services."
+          ]
+        }
+      ]
+    },
+    {
+      "topicID": 2,
+      "head": "Types of Rendering in Next.js",
+      "title": "Rendering Strategies",
+      "notes": [
+        {
+          "type": "subsection",
+          "subhead": "1. Static Site Generation (SSG)",
+          "listType": "bullets",
+          "points": [
+            {
+              "description": "The HTML file is generated at build time and is reused for each request."
+            },
+            {
+              "description": "SSG occurs at build time, when the application is deployed on the server."
+            }
+          ]
+        },
+        {
+          "type": "subsection",
+          "subhead": "2. Client-Side Rendering (CSR)",
+          "listType": "numbers",
+          "points": [
+            {
+              "description": "CSR refers to rendering where the content is rendered in the browser using JavaScript after the initial HTML is loaded."
+            },
+            {
+              "description": "Useful when SEO is not needed, such as dashboards or admin panels."
+            },
+            {
+              "description": "Best for dynamic and personalized content per user."
+            }
+          ]
+        },
+        {
+          "type": "subsection",
+          "subhead": "3. Server-Side Rendering (SSR)",
+          "listType": "bullets",
+          "points": [
+            {
+              "description": "The HTML of a page is generated on the server per request, then sent to the browser."
+            },
+            {
+              "description": "Helpful when data changes frequently."
+            },
+            {
+              "description": "Useful when content must be personalized or protected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicID": 3,
+      "head": "Advanced Server-Side Rendering",
+      "title": "Static SSR and Dynamic SSR",
+      "notes": [
+        {
+          "type": "subsection",
+          "subhead": "1. Static SSR (SSR with Caching)",
+          "listType": "numbers",
+          "points": [
+            {
+              "description": "SSR with manual or automatic caching."
+            },
+            {
+              "description": "Data is fetched on the server for every request, but can be cached at the CDN or server level to improve performance."
+            },
+            {
+              "description": "Great when the data changes occasionally, but still needs to be fresh."
+            },
+            {
+              "description": "Best suited for e-commerce sites, product catalogs, or blogs with periodic updates."
+            }
+          ]
+        },
+        {
+          "type": "subsection",
+          "subhead": "2. Dynamic SSR (No Caching)",
+          "listType": "numbers",
+          "points": [
+            {
+              "description": "SSR that runs on every request with no cache."
+            },
+            {
+              "description": "Always hits the server/API freshly."
+            },
+            {
+              "description": "Ensures real-time or personalized content."
+            },
+            {
+              "description": "Useful for dashboards, live data feeds, and stock market apps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicID": 4,
+      "head": "Components in Next.js",
+      "title": "Server-Side and Client-Side Components",
+      "notes": [
+        {
+          "type": "subsection",
+          "subhead": "1. Server-Side Components",
+          "listType": "numbers",
+          "points": [
+            {
+              "description": "All components in the `app` directory are server components by default."
+            },
+            {
+              "description": "Rendered on the server and sent to the client as static HTML."
+            },
+            {
+              "description": "Can fetch data directly from the server or database."
+            },
+            {
+              "description": "No Client-Side JavaScript execution."
+            },
+            {
+              "description": "Do not support React Hooks, Browser APIs, or interactivity."
+            },
+            {
+              "description": "If needed, the `use server` directive can be applied explicitly."
+            },
+            {
+              "description": "Great for SEO, security, and reducing bundle size."
+            }
+          ]
+        },
+        {
+          "type": "subsection",
+          "subhead": "2. Client-Side Components",
+          "listType": "numbers",
+          "points": [
+            {
+              "description": "Rendered on the client-side browser."
+            },
+            {
+              "description": "Require `use client` directive at the top of the file."
+            },
+            {
+              "description": "Support React Hooks (useState, useEffect, etc.)."
+            },
+            {
+              "description": "Enable interactivity such as forms, events, and animations."
+            },
+            {
+              "description": "Useful when working with browser-specific APIs."
+            },
+            {
+              "description": "Best for chat apps, forms, and real-time UI updates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+        "topicID": 5,
+        "head": "React Server Components and Next.js Setup",
+        "title": "RSC, Metadata, and Project Structure",
+        "notes": [
+            {
+            "type": "subsection",
+            "subhead": "React Server Components (RSC)",
+            "points": [
+                {
+                "tagName": "Definition",
+                "description": "React Server Components are a powerful new feature in React that can be rendered on the server."
+                },
+                {
+                "tagName": "Default Behavior",
+                "description": "In Next.js App Router, components are rendered on the server by default."
+                }
+            ]
+            },
+            {
+            "type": "subsection",
+            "subhead": "Rendering Process",
+            "points": [
+                {
+                "tagName": "Step 1",
+                "description": "React renders the component into a special data format called the React Server Component Payload (RSC Payload)."
+                },
+                {
+                "tagName": "Step 2",
+                "description": "Next.js uses this payload and Client Component instructions to generate HTML on the server."
+                },
+                {
+                "tagName": "Step 3",
+                "description": "On the client, the payload reconciles Client and Server Component trees, updates the DOM, and hydrates interactive components."
+                }
+            ]
+            },
+            {
+            "type": "subsection",
+            "subhead": "Create a New App",
+            "points": [
+                {
+                "tagName": "Setup",
+                "description": "Create and navigate into a folder, open terminal, and run `npx create-next-app@latest`."
+                },
+                {
+                "tagName": "Start",
+                "description": "Navigate into the project with `cd app-name` and run `npm run dev` to start the development server."
+                }
+            ]
+            },
+            {
+            "type": "subsection",
+            "subhead": "Page Metadata",
+            "points": [
+                {
+                "tagName": "Purpose",
+                "description": "Metadata enhances SEO and improves user experience."
+                },
+                {
+                "tagName": "Implementation",
+                "description": "Each page can export a metadata object in the app directory to define title, description, and icons."
+                }
+            ]
+            },
+            {
+            "type": "subsection",
+            "subhead": "Folder Structure",
+            "points": [
+                {
+                "tagName": "src/",
+                "description": "Root source folder for project files."
+                },
+                {
+                "tagName": "components/",
+                "description": "Reusable UI parts like Header.js, Footer.js, Hero.js, and Features.js."
+                },
+                {
+                "tagName": "app/",
+                "description": "Contains page-level files such as Page.js for routing."
+                }
+            ]
+            }
+        ],
+        "examples": {
+            "title": "Code Examples",
+            "Language": "javascript",
+            "code": "export const metadata = {\n  title: \"About us page\",\n  description: \"Description for my About Us page.\",\n  icons: {\n    icon: '/favicon.png', // public/ folder at root\n  },\n};"
+        }
+    },
+    { 
+        "topicID": 6,
+        "head": "Importing Components with Alias Paths",
+        "title": "Simplifying Imports in Next.js",
+        "notes": [
+            {
+            "type": "paragraph",
+            "content": "Instead of writing long relative imports like `../../../../components/Header`, Next.js supports setting up alias paths for cleaner and more maintainable imports."
+            },
+            {
+            "type": "subsection",
+            "subhead": "Why Use Alias Paths?",
+            "points": [
+                {
+                "tagName": "Cleaner Imports",
+                "description": "Avoid deep relative paths by using simple aliases."
+                },
+                {
+                "tagName": "Maintainability",
+                "description": "Makes refactoring folder structures easier without updating all import paths."
+                },
+                {
+                "tagName": "Consistency",
+                "description": "All developers on the team follow the same import style."
+                }
+            ]
+            },
+            {
+            "type": "subsection",
+            "subhead": "Example Imports",
+            "points": [
+                {
+                "tagName": "Header",
+                "description": "import Header from '@components/Header';"
+                },
+                {
+                "tagName": "Footer",
+                "description": "import Footer from '@components/Footer';"
+                }
+            ]
+            },
+            {
+            "type": "subsection",
+            "subhead": "Configuration (jsconfig.json)",
+            "points": [
+                {
+                "tagName": "baseUrl",
+                "description": "Set the base directory for resolving non-relative module names."
+                },
+                {
+                "tagName": "paths",
+                "description": "Define custom aliases for directories."
+                }
+            ]
+            },
+            {
+            "type": "subsection",
+            "subhead": "Common Aliases",
+            "points": [
+                {
+                "tagName": "@components",
+                "description": "For all UI components."
+                },
+                {
+                "tagName": "@utils",
+                "description": "For utility/helper functions."
+                },
+                {
+                "tagName": "@hooks",
+                "description": "For React custom hooks."
+                },
+                {
+                "tagName": "@styles",
+                "description": "For global or module CSS/SCSS files."
+                }
+            ]
+            },
+            {
+            "type": "subsection",
+            "subhead": "Notes & Pitfalls",
+            "points": [
+                {
+                "tagName": "Support",
+                "description": "Next.js supports alias paths out of the box when configured with `jsconfig.json` or `tsconfig.json`."
+                },
+                {
+                "tagName": "Missing Aliases",
+                "description": "If you forget to update jsconfig.json after moving folders, imports will break."
+                },
+                {
+                "tagName": "TypeScript Users",
+                "description": "Use `tsconfig.json` instead of `jsconfig.json` for alias configuration."
+                }
+            ]
+            }
+        ],
+        "examples": {
+            "title": "Alias Import Example",
+            "Language": "json",
+            "code": "{\n  \"compilerOptions\": {\n    \"baseUrl\": \"src\",\n    \"paths\": {\n      \"@/\": [\"./src/\"],\n      \"@components/*\": [\"components/*\"],\n      \"@utils/*\": [\"utils/*\"],\n      \"@hooks/*\": [\"hooks/*\"],\n      \"@styles/*\": [\"styles/*\"]\n    }\n  }\n}"
+        }
+        }
+    
+
+  ]
+}

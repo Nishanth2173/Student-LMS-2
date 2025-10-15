@@ -1,0 +1,650 @@
+{
+  "topic": "Node.js",
+  "concepts": [
+    {
+        "topicID":1,
+        "head":"Installation of Node.js ",
+        "notes":[
+            {
+                "type":"numbers",
+                "list":[
+                    "Go to the official Node.js website: https://nodejs.org/",
+                    "Download the LTS (Long Term Support) version for your operating system (Windows, macOS, or Linux).",
+                    "Run the installer and follow the on-screen instructions.",
+                    "Verify the installation by opening a terminal or command prompt and typing 'node -v' to check the Node.js version and 'npm -v' to check the npm version."
+                ]
+            },
+            {
+                "type":"paragraph",
+                "content":"Node.js comes with npm (Node Package Manager) by default, which is used to manage packages and dependencies for your Node.js projects."
+            },
+            {
+                "type":"paragraph",
+                "content":"For macOS users, it's recommended to use a version manager like nvm (Node Version Manager) to easily switch between different Node.js versions."
+            },
+            {
+                "type":"paragraph",
+                "content":"For Linux users, you can also install Node.js using package managers like apt (for Debian-based distributions) or yum (for Red Hat-based distributions)."
+            },
+            {
+                "type":"paragraph",
+                "content":"After installation, you can start creating Node.js applications by creating JavaScript files and running them using the 'node' command in your terminal."
+            },
+            {
+                "type":"paragraph",
+                "content":"For more detailed instructions and troubleshooting, refer to the official Node.js documentation: https://nodejs.org/en/docs/"
+            }
+        ]
+    },
+    {
+        "topicID": 2,
+        "head": "Introduction to Node.js",
+        "title": "Getting Started with Node.js",
+        "notes": [
+            {
+                "type": "paragraph",
+                "content": "Node.js is a powerful JavaScript runtime built on Chrome's V8 JavaScript engine. It allows developers to run JavaScript on the server side, enabling the creation of scalable and high-performance web applications. Node.js uses an event-driven, non-blocking I/O model, making it efficient and suitable for data-intensive real-time applications."
+            },
+            {
+                "type": "subsection",
+                "subhead": "Key Features of Node.js",
+                "points": [
+                {
+                    "feature": "Asynchronous and Event-Driven",
+                    "description": "Node.js uses non-blocking I/O operations, allowing multiple operations to be handled concurrently without waiting for any single operation to complete."
+                },
+                {
+                    "feature": "Single-Threaded but Highly Scalable",
+                    "description": "Node.js operates on a single-threaded event loop, but it can handle many connections simultaneously through its asynchronous nature."
+                },
+                {
+                    "feature": "Cross-Platform",
+                    "description": "Node.js can run on various operating systems, including Windows, macOS, and Linux."
+                },
+                {
+                    "feature": "Rich Ecosystem",
+                    "description": "Node.js has a vast ecosystem of libraries and modules available through npm (Node Package Manager), making it easy to add functionality to applications."
+                }
+                ]
+            },
+            {
+                "type":"subsection",
+                "subhead":"V8 Engine",
+                "ListType":"bullets",
+                "points":[
+                    {
+                        "description":"The V8 engine compiles JavaScript directly to machine code, resulting in fast execution."
+                    },
+                    {
+                        "description":"V8 includes a garbage collector that automatically manages memory allocation and deallocation."
+                    },
+                    {
+                        "description":"V8 uses JIT compilation to optimize code execution based on runtime behavior."
+                    }
+                ]
+            }
+         ]
+    },
+    {
+        "topicID": 3,
+        "head":"Runtime Environment",
+        "title":"What is the Runtime Environment in Node.js?",
+        "notes":[
+            {
+                "type":"paragraph",
+                "content":"The runtime environment in Node.js refers to the context in which Node.js applications are executed. It provides the necessary infrastructure and resources for running JavaScript code outside of a web browser. The Node.js runtime environment includes the V8 JavaScript engine, which compiles and executes JavaScript code, as well as a set of built-in modules that provide various functionalities such as file system access, networking, and more."
+            },
+            {
+                "type":"subsection",
+                "subhead":"Key Components of Node.js Runtime Environment",
+                "points":[
+                    {
+                        "component":"V8 Engine",
+                        "description":"The V8 engine is responsible for executing JavaScript code. It compiles JavaScript into machine code, allowing for fast execution."
+                    },
+                    {
+                        "component":"Event Loop",
+                        "description":"The event loop is a core part of Node.js that handles asynchronous operations. It allows Node.js to perform non-blocking I/O operations, enabling it to handle multiple requests concurrently."
+                    },
+                    {
+                        "component":"Built-in Modules",
+                        "description":"Node.js comes with a variety of built-in modules that provide essential functionalities, such as 'fs' for file system operations, 'http' for creating web servers, and 'path' for handling file paths."
+                    },
+                    {
+                        "component":"npm (Node Package Manager)",
+                        "description":"npm is the default package manager for Node.js. It allows developers to install and manage third-party libraries and modules, making it easy to extend the functionality of Node.js applications."
+                    }
+                ]
+            },
+            {
+                "type":"paragraph",
+                "content":"Overall, the Node.js runtime environment provides a robust platform for building server-side applications using JavaScript, leveraging its asynchronous capabilities and extensive ecosystem of modules."
+            }
+        ]
+    },
+    {
+  "topicID": 4,
+  "head": "Modules in Node.js",
+  "title": "Node.js Modules",
+  "notes": [
+    {
+      "type": "paragraph",
+      "content": "Modules in Node.js are reusable blocks of code that encapsulate specific functionality. They help in organizing code, promoting code reuse, and managing dependencies. Node.js has a built-in module system that allows developers to create their own modules as well as use third-party modules from the npm registry."
+    },
+    {
+      "type": "subsection",
+      "subhead": "Types of Modules",
+      "points": [
+        {
+          "tagName": "Core Modules",
+          "description": "These are built-in modules that come with Node.js. They provide essential functionalities for building server-side applications."
+        },
+        {
+          "tagName": "Examples of Core Modules",
+          "description": "fs - File system operations\nhttp - HTTP server and client\npath - File path utilities\nos - Operating system utilities\nevents - Event handling\nutil - Utility functions\nstream - Stream handling\ncrypto - Cryptographic functions\nurl - URL parsing\nquerystring - URL query string handling"
+        },
+        {
+          "tagName": "Local Modules",
+          "description": "Modules created by developers to organize their project-specific logic into reusable files."
+        },
+        {
+          "tagName": "Third-Party Modules",
+          "description": "Modules installed from the npm (Node Package Manager) registry, such as Express, Lodash, or Mongoose."
+        },
+        {
+         "description": "To use any built-in module, use the require() function."
+        }
+       ]
+      },
+      {
+        "examples":{
+            "title":"Example of Using Core Modules",
+            "Language":"javascript",
+            "code":"// Using the 'fs' module to read a file\nconst fs = require('fs');\n\nfs.readFile('example.txt', 'utf8', (err, data) => {\n   if (err) {\n       console.error(err);\n       return;\n   }\n   console.log(data);\n});"
+        }
+      }
+     ]
+    },
+    {
+      "topicID": 5,
+      "head": "FS (File System) Module",
+      "title": "Working with the File System in Node.js",
+      "notes": [
+        {
+          "type": "paragraph",
+          "content": "The File System (fs) module in Node.js provides a way to interact with the file system. It allows performing various operations like reading, writing, appending, deleting, and more. This module can be used synchronously or asynchronously."
+        },
+        {
+          "type": "subsection",
+          "subhead": "Commonly Used Methods",
+          "points": [
+            {
+              "method": "fs.readFile",
+              "description": "Reads the contents of a file asynchronously."
+            },
+            {
+              "method": "fs.writeFile",
+              "description": "Writes data to a file, replacing the file if it already exists."
+            },
+            {
+              "method": "fs.appendFile",
+              "description": "Appends data to a file; if the file does not exist, it is created."
+            },
+            {
+              "method": "fs.unlink",
+              "description": "Deletes a file."
+            },
+            {
+              "method": "fs.rename",
+              "description": "Renames a file."
+            },
+            {
+              "method": "fs.access",
+              "description": "Checks the existence and permissions of a file."
+            },
+            {
+              "method": "fs.mkdir",
+              "description": "Creates a new directory."
+            },
+            {
+              "method": "fs.readdir",
+              "description": "Reads the contents of a directory."
+            }
+          ]
+        }
+      ],
+      "examples": {
+        "title": "Examples of FS Module Usage",
+        "Language": "javascript",
+        "code": "// Reading Files\nfs.readFile('sample.txt', 'utf8', (err, data) => {\n   if (err) {\n       console.error(err);\n       return;\n   }\n   console.log(data);\n});\n\n// Writing Files\nfs.writeFile('sample.txt', 'Hello, world!', (err) => {\n   if (err) {\n       console.error(err);\n       return;\n   }\n   console.log('File written successfully');\n});\n\n// Appending to Files\nfs.appendFile('sample.txt', '\\nAppended new text.', (err) => {\n   if (err) {\n       console.error(err);\n       return;\n   }\n   console.log('File appended successfully');\n});\n\n// Deleting Files\nfs.unlink('sample.txt', (err) => {\n   if (err) {\n       console.error(err);\n       return;\n   }\n   console.log('File deleted successfully');\n});\n\n// Renaming Files\nfs.rename('oldFileName.txt', 'newFileName.txt', (err) => {\n   if (err) {\n       console.error(err);\n       return;\n   }\n   console.log('File renamed successfully');\n});\n\n// Checking File Existence\nfs.access('sample.txt', fs.constants.F_OK, (err) => {\n   console.log(`${err ? 'File does not exist' : 'File exists'}`);\n});\n\n// Creating Directories\nfs.mkdir('SampleDir', { recursive: true }, (err) => {\n   if (err) {\n       console.error(err);\n       return;\n   }\n   console.log('Directory created successfully');\n});\n\n// Reading Directories\nfs.readdir('SampleDir', (err, files) => {\n   if (err) {\n       console.error(err);\n       return;\n   }\n   console.log('Directory contents:', files);\n});"
+      }
+    },
+    {
+    "topicID": 5,
+    "head": "HTTP and HTTPS Modules",
+    "notes": [
+        {
+        "type": "bullets",
+        "list": [
+            "The 'http' and 'https' modules in Node.js are used to create web servers and handle HTTP/HTTPS requests and responses.",
+            "These modules allow developers to build server-side applications that can serve web pages, APIs, and other resources over the web.",
+            "The 'http' module is used for creating HTTP servers, while the 'https' module is used for creating secure HTTPS servers."
+        ]
+        },
+        {
+        "type": "subsection",
+        "subhead": "Key Features of the HTTP Module",
+        "points": [
+            {
+            "description": "Create web servers that can handle requests and send responses."
+            },
+            {
+            "description": "Supports handling different routes (URLs) and sending different types of content."
+            },
+            {
+            "description": "Can serve plain text, JSON, or other types of responses."
+            }
+        ]
+        },
+        {
+        "type": "subsection",
+        "subhead": "HTTPS Module",
+        "points": [
+            {
+            "description": "The 'https' module is the secure version of 'http'."
+            },
+            {
+            "description": "It uses SSL/TLS protocols to encrypt communication between the client and the server."
+            },
+            {
+            "description": "Commonly used for websites that require security, such as login forms, payments, and APIs."
+            },
+            {
+            "description": "Requires an SSL certificate (self-signed or CA-signed) to be configured on the server."
+            }
+        ]
+        },
+        {
+         "examples": 
+        {
+        "title": "Creating a Basic HTTP Server",
+        "Language": "javascript",
+        "code": "const http = require('http');\nconst server = http.createServer((req, res) => {\n   res.write('This is first server application');\n   res.end();\n});\nserver.listen(5500);\n\n// Check in browser: http://localhost:5500/"
+        }
+      },
+      {
+        "examples": 
+        {
+        "title": "HTTP Server with Headers",
+        "Language": "javascript",
+      "code": "const http = require('http');\nconst server = http.createServer((req, res) => {\n   res.writeHead(200, { 'Content-Type': 'text/plain' });\n   res.end('Hello, World!');\n});\nserver.listen(5500, '127.0.0.1', () => {\n   console.log('Server running at http://127.0.0.1:5500/');\n});"
+      }
+    },
+    {
+        "examples": 
+        {
+        "title": "Handling Routes with Plain Text",
+        "Language": "javascript",
+        "code": "const http = require('http');\nconst server = http.createServer((req, res) => {\n   res.writeHead(200, { 'Content-Type': 'text/plain' });\n   if (req.url === '/') {\n       res.end('Home Page');\n   } else if (req.url === '/about') {\n       res.end('About Page');\n   } else {\n       res.end('404 Not Found');\n   }\n});\nserver.listen(3000, '127.0.0.1', () => {\n   console.log('Server running at http://127.0.0.1:3000/');\n});"
+      }
+    },
+    {
+        "examples":
+            {
+      "title": "Handling Routes with JSON Responses",
+      "Language": "javascript",
+      "code": "const http = require('http');\nconst server = http.createServer((req, res) => {\n   if (req.url === '/data') {\n       res.writeHead(200, { 'Content-Type': 'application/json' });\n       const data = { message: 'Hello, World!', timestamp: new Date() };\n       res.end(JSON.stringify(data));\n   } else {\n       res.writeHead(404, { 'Content-Type': 'application/json' });\n       res.end(JSON.stringify({ error: '404 Not Found' }));\n   }\n});\nserver.listen(3000, '127.0.0.1', () => {\n   console.log('Server running at http://127.0.0.1:3000/');\n});"
+    }
+     }
+     ]
+    },
+{
+  "topicID": 6,
+  "head": "Events Module",
+  "title": "Working with Events in Node.js",
+  "notes": [
+    {
+      "type": "paragraph",
+      "content": "The 'events' module in Node.js allows developers to implement event-driven programming. It provides a way to handle asynchronous events such as I/O operations, timers, and custom events."
+    },
+    {
+      "type": "subsection",
+      "subhead": "EventEmitter Class",
+      "points": [
+        {
+          "description": "EventEmitter is a class provided by the 'events' module."
+        },
+        {
+          "description": "It is used to create, emit, and listen to custom events."
+        },
+        {
+          "description": "It provides methods like 'on' to attach a listener and 'emit' to trigger an event."
+        }
+      ]
+    },
+    {
+      "type": "subsection",
+      "subhead": "Steps to Create Events",
+      "points": [
+        {
+          "description": "1. Import the 'events' module."
+        },
+        {
+          "description": "2. Create an instance using the EventEmitter class."
+        },
+        {
+          "description": "3. Use the 'on' method to attach a listener to an event."
+        },
+        {
+          "description": "4. Use the 'emit' method to trigger an event."
+        }
+      ]
+    },
+    {
+        "examples": 
+            {
+            "title": "Creating and Handling a Custom Event",
+            "Language": "javascript",
+            "code": "const EventEmitter = require('events');\n\nconst myEmitter = new EventEmitter();\n\n// Attach a listener to the event\nmyEmitter.on('message', () => {\n   console.log('Welcome to Hyderabad');\n});\n\n// Trigger the event\nmyEmitter.emit('message');"
+            }
+        
+        }
+    ]
+    },
+    {
+  "topicID": 7,
+  "head": "EventEmitter Methods",
+  "notes": [
+    {
+      "type": "subsection",
+      "subhead": "Event Methods Overview",
+      "points": [
+        { "tagName":"on(eventName, listener) ","description": "- Adds a listener to the end of the listeners array for the specified event." },
+        { "tagName":"once(eventName, listener) ","description": "- Adds a one-time listener that is invoked only the first time the event is fired." },
+        { "tagName":"emit(eventName, [...args]) ","description": "- Synchronously triggers the event handlers that are listening for the event." },
+        { "tagName":"removeListener(eventName, listener) ","description": "- Removes a specific listener from the listener array for the event." },
+        { "tagName":"removeAllListeners([eventName]) ","description": "- Removes all listeners, or those of the specified event." },
+        { "tagName":"listeners(eventName) ","description": "- Returns a copy of the array of listeners for the event." },
+        { "tagName":"listenerCount(eventName) ","description": "- Returns the number of listeners listening to the event." },
+        { "tagName":"eventNames() ","description": "- Returns an array listing the events for which the emitter has registered listeners." }
+      ]
+    },
+    {
+      "examples": {
+        "title": "on(eventName, listener)",
+        "Language": "javascript",
+        "code": "const EventEmitter = require('events');\nconst emitter = new EventEmitter();\n\nemitter.on('event', (message) => {\n  console.log(message);\n});\n\nconst listener1 = (message) => console.log('Listener 1:', message);\nemitter.on('event', listener1);\n\nemitter.emit('event', 'Hello World!');\nemitter.emit('event', 'Hello World!');"
+      }
+    },
+    {
+      "examples": {
+        "title": "once(eventName, listener)",
+        "Language": "javascript",
+        "code": "const EventEmitter = require('events');\nconst emitter = new EventEmitter();\n\nemitter.once('event', (message) => {\n  console.log(message);\n});\n\nemitter.emit('event', 'Hello World!');\nemitter.emit('event', 'Hello Again!'); // No output"
+      }
+    },
+    {
+      "examples": {
+        "title": "emit(eventName, [...args])",
+        "Language": "javascript",
+        "code": "const EventEmitter = require('events');\nconst emitter = new EventEmitter();\n\nemitter.on('event', (message) => console.log(message));\nemitter.emit('event', 'Hello World!');\nemitter.emit('event', 'Hello Again!');"
+      }
+    },
+    {
+      "examples": {
+        "title": "removeListener(eventName, listener)",
+        "Language": "javascript",
+        "code": "const EventEmitter = require('events');\nconst emitter = new EventEmitter();\n\nconst messageListener = () => { console.log('Welcome to Hyderabad'); };\nemitter.on('message', messageListener);\nemitter.removeListener('message', messageListener);\nemitter.emit('message'); // No output"
+      }
+    },
+    {
+      "examples": {
+        "title": "removeAllListeners([eventName])",
+        "Language": "javascript",
+        "code": "const EventEmitter = require('events');\nconst emitter = new EventEmitter();\n\nemitter.on('event', (message) => console.log('First:', message));\nemitter.on('event', (message) => console.log('Second:', message));\nemitter.removeAllListeners('event');\nemitter.emit('event', 'Hello World!'); // No output"
+      }
+    },
+    {
+      "examples": {
+        "title": "listeners(eventName)",
+        "Language": "javascript",
+        "code": "const EventEmitter = require('events');\nconst emitter = new EventEmitter();\n\nconst listener1 = (message) => console.log('Listener 1:', message);\nconst listener2 = (message) => console.log('Listener 2:', message);\n\nemitter.on('event', listener1);\nemitter.on('event', listener2);\n\nconst listeners = emitter.listeners('event');\nconsole.log(listeners); // [[Function: listener1],[Function: listener2]]\nconsole.log(listeners.length); // 2"
+      }
+    },
+    {
+      "examples": {
+        "title": "listenerCount(eventName)",
+        "Language": "javascript",
+        "code": "const EventEmitter = require('events');\nconst emitter = new EventEmitter();\n\nemitter.on('event', (message) => console.log('Listener:', message));\n\nconst count = emitter.listenerCount('event');\nconsole.log(count); // 1"
+      }
+    },
+    {
+      "examples": {
+        "title": "eventNames()",
+        "Language": "javascript",
+        "code": "const EventEmitter = require('events');\nconst emitter = new EventEmitter();\n\nconst listener1 = (message) => console.log('Listener 1:', message);\nconst listener2 = (message) => console.log('Listener 2:', message);\n\nemitter.on('event1', listener1);\nemitter.on('event2', listener2);\n\nconst eventNames = emitter.eventNames();\nconsole.log(eventNames); // ['event1', 'event2']"
+      }
+    }
+  ]
+ },
+ {
+  "topicID": 9,
+  "head": "URL Module",
+  "notes": [
+    {
+      "type": "bullets",
+      "list": [
+        "Modern URL handling uses the URL class.",
+        "It provides utilities for URL resolution and parsing.",
+        "It can be used to parse, format, resolve, and validate URLs."
+      ]
+    },
+    {
+      "type": "subsection",
+      "subhead": "Steps to Create and Parse URLs",
+      "points": [
+        { "tagName":"Import URL Module:","description": " const { URL } = require('url');" },
+        { "tagName":"Parse a URL using:","description": " const parsedUrl = new URL(urlString);" },
+        { "tagName":"Modify URL components:","description": " url.username = 'myname';" }
+      ]
+    },
+    {
+      "type": "subsection",
+      "subhead": "Formatting a URL",
+      "points": [
+        { "description": "Takes a URL object and returns a formatted URL string." },
+        { "tagName":"Example:","description": " const formattedUrl = url.format(obj);" },
+        { "tagName":"Output: ","description": "https://www.google.com:8080/search?q=nodejs&oq=nodejs#hash" }
+      ]
+    },
+    {
+      "type": "subsection",
+      "subhead": "Resolving URLs",
+      "points": [
+        { "description": "Resolves a target URL relative to a base URL." },
+        { "tagName":"Example:","description": " const resolvedUrl = url.resolve(baseUrl, relativeUrl);" }
+      ]
+    },
+    {
+      "type": "subsection",
+      "subhead": "URLSearchParams API",
+      "points": [
+        { "description": "Provides utility methods to work with the query string of a URL." },
+        { "tagName":"Create URLSearchParams object: ","description": "const params = new URLSearchParams('q=nodejs&oq=nodejs');" },
+        { "tagName":"Add parameters:","description": " params.append('q', 'node'); params.append('oq', 'nodejs');" },
+        { "tagName":"Delete parameters:","description": " params.delete('q');" }
+      ]
+    },
+    {
+      "type": "subsection",
+      "subhead": "WHATWG URL API",
+      "points": [
+        { "description": "Modern standardized API for parsing, constructing, and manipulating URLs." },
+        { "tagName":"Read components:","description": " myURL.protocol, myURL.hostname, etc." },
+        { "tagName":"Modify components:","description": " myURL.pathname = '/expressjs'; myURL.searchParams.append('oq', 'nodejs');" }
+      ]
+    },
+    {
+      "examples": {
+        "title": "Parsing a URL",
+        "Language": "javascript",
+        "code": "const { URL } = require('url');\nconst urlString = 'https://www.xyz.com:8080/search?q=nodejs&oq=nodejs#hash';\nconst parsedUrl = new URL(urlString);\nparsedUrl.username = 'myname';\nconsole.log(parsedUrl);"
+      }
+    },
+    {
+      "examples": {
+        "title": "Formatting a URL",
+        "Language": "javascript",
+        "code": "const url = require('url');\nconst obj = {\n  protocol: 'https:',\n  hostname: 'www.google.com',\n  port: 8080,\n  pathname: '/search',\n  query: { q: 'nodejs', oq: 'nodejs' },\n  hash: '#hash'\n};\nconst formattedUrl = url.format(obj);\nconsole.log(formattedUrl);"
+      }
+    },
+    {
+      "examples": {
+        "title": "Resolving URLs",
+        "Language": "javascript",
+        "code": "const url = require('url');\nconst baseUrl = 'https://www.google.com:8080';\nconst relativeUrl = '/search.html?q=nodejs&oq=nodejs#hash';\nconst resolvedUrl = url.resolve(baseUrl, relativeUrl);\nconsole.log(resolvedUrl);"
+      }
+    },
+    {
+      "examples": {
+        "title": "Using URLSearchParams",
+        "Language": "javascript",
+        "code": "const { URLSearchParams } = require('url');\nconst params = new URLSearchParams('q=nodejs&oq=nodejs');\nconsole.log(params.get('q'));\nconsole.log(params.get('oq'));\nparams.append('q', 'node');\nparams.append('oq', 'nodejs');\nconsole.log(params.toString());\nparams.delete('q');\nconsole.log(params.toString());"
+      }
+    },
+    {
+      "examples": {
+        "title": "WHATWG URL API",
+        "Language": "javascript",
+        "code": "const { URL } = require('url');\nconst myURL = new URL('https://www.google.com:8080/search?q=nodejs');\nconsole.log(myURL.href);\nconsole.log(myURL.protocol);\nmyURL.pathname = '/expressjs';\nmyURL.searchParams.append('oq', 'nodejs');"
+      }
+    }
+  ]
+},
+{
+  "topicID": 10,
+  "head": "Querystring Module",
+  "notes": [
+    {
+      "type": "bullets",
+      "list": [
+        "The 'querystring' module provides utilities for parsing and formatting URL query strings.",
+        "It can be used to parse, stringify, escape, and unescape query strings."
+      ]
+    },
+    {
+      "type": "subsection",
+      "subhead": "Steps to Use Querystring Module",
+      "points": [
+        { "tagName":"Import the module:","description": " const querystring = require('querystring');" },
+        { "tagName":"Parse a query string: ","description": "const parsed = querystring.parse(queryString);" },
+        { "tagName":"Stringify an object: ","description": "const queryString = querystring.stringify(obj);" },
+        { "tagName":"Escape a query string:","description": " const escaped = querystring.escape('q=nodejs&oq=nodejs');" },
+        { "tagName":"Unescape a query string:","description": " const unescaped = querystring.unescape('q%3Dnodejs%26oq%3Dnodejs');" }
+      ]
+    },
+    {
+      "examples": {
+        "title": "Parsing a Query String",
+        "Language": "javascript",
+        "code": "const querystring = require('querystring');\nconst queryString = 'q=nodejs&oq=nodejs&gs_lcrp=EgZjaHJvbWU';\nconst parsed = querystring.parse(queryString);\nconsole.log(parsed);\n// Output: { q: 'nodejs', oq: 'nodejs', gs_lcrp: 'EgZjaHJvbWU' }"
+      }
+    },
+    {
+      "examples": {
+        "title": "Stringifying an Object",
+        "Language": "javascript",
+        "code": "const querystring = require('querystring');\nconst obj = { q: 'nodejs', oq: 'nodejs', gs_lcrp: 'EgZjaHJvbWU' };\nconst queryString = querystring.stringify(obj);\nconsole.log(queryString);\n// Output: 'q=nodejs&oq=nodejs&gs_lcrp=EgZjaHJvbWU'"
+      }
+    },
+    {
+      "examples": {
+        "title": "Encoding a Query String",
+        "Language": "javascript",
+        "code": "const querystring = require('querystring');\nconst escaped = querystring.escape('q=nodejs&oq=nodejs');\nconsole.log(escaped);\n// Output: q%3Dnodejs%26oq%3Dnodejs"
+      }
+    },
+    {
+      "examples": {
+        "title": "Decoding a Query String",
+        "Language": "javascript",
+        "code": "const querystring = require('querystring');\nconst unescaped = querystring.unescape('q%3Dnodejs%26oq%3Dnodejs');\nconsole.log(unescaped);\n// Output: q=nodejs&oq=nodejs"
+      }
+    }
+  ]
+},
+  {
+  "topicID": 11,
+  "head": "Crypto Module",
+  "notes": [
+    {
+      "type": "bullets",
+      "list": [
+        "The 'crypto' module provides cryptographic functionality in Node.js.",
+        "It includes methods for hashing, HMAC, encryption, decryption, signing, and verifying data.",
+        "Hashes are one-way functions; data cannot be reversed from the hash.",
+        "It wraps OpenSSL's cryptographic functions, providing secure implementations."
+      ]
+    },
+    {
+      "type": "subsection",
+      "subhead": "Common Uses of Crypto Module",
+      "points": [
+        { "tagName":"Hashing: ","description": "Creating secure digests of data (SHA256, SHA512, etc.)." },
+        { "tagName":"HMAC:","description": " Creating keyed-hash message authentication codes." },
+        { "tagName":"Encryption/Decryption:","description": " Symmetric key encryption like AES." },
+        { "tagName":"Digital Signatures:","description": " Signing and verifying data using public/private keys." }
+      ]
+    },
+    {
+      "examples": {
+        "title": "Creating a SHA-256 Hash",
+        "Language": "javascript",
+        "code": "const crypto = require('crypto');\nconst hash = crypto.createHash('sha256');\nhash.update('Hello World');\nconst digest = hash.digest('hex');\nconsole.log(digest);\n// Output: a591a6d40bf420404a011733cfb7b190d62c65bf0bcda32b57b277d9ad9f146e"
+      }
+    },
+    {
+      "examples": {
+        "title": "Creating HMAC with SHA256",
+        "Language": "javascript",
+        "code": "const crypto = require('crypto');\nconst hmac = crypto.createHmac('sha256', 'secret-key');\nhmac.update('Hello World');\nconst digest = hmac.digest('hex');\nconsole.log(digest);\n// Output: HMAC hash of 'Hello World'"
+      }
+    },
+    {
+      "examples": {
+        "title": "Encrypting and Decrypting Text",
+        "Language": "javascript",
+        "code": "const crypto = require('crypto');\nconst algorithm = 'aes-256-cbc';\nconst key = crypto.randomBytes(32);\nconst iv = crypto.randomBytes(16);\n\n// Encryption\nconst cipher = crypto.createCipheriv(algorithm, key, iv);\nlet encrypted = cipher.update('Hello World', 'utf8', 'hex');\nencrypted += cipher.final('hex');\nconsole.log('Encrypted:', encrypted);\n\n// Decryption\nconst decipher = crypto.createDecipheriv(algorithm, key, iv);\nlet decrypted = decipher.update(encrypted, 'hex', 'utf8');\ndecrypted += decipher.final('utf8');\nconsole.log('Decrypted:', decrypted);\n// Output: Hello World"
+      }
+    },
+    {
+      "examples": {
+        "title": "Signing and Verifying Data",
+        "Language": "javascript",
+        "code": "const crypto = require('crypto');\nconst { privateKey, publicKey } = crypto.generateKeyPairSync('rsa', { modulusLength: 2048 });\n\nconst sign = crypto.createSign('SHA256');\nsign.update('Hello World');\nsign.end();\nconst signature = sign.sign(privateKey, 'hex');\nconsole.log('Signature:', signature);\n\nconst verify = crypto.createVerify('SHA256');\nverify.update('Hello World');\nverify.end();\nconst isVerified = verify.verify(publicKey, signature, 'hex');\nconsole.log('Verified:', isVerified);\n// Output: true"
+      }
+    }
+  ]
+},
+    {
+  "topicID": 12,
+  "head": "Sample Code",
+  "title":"Create and Serve an HTML page using Node.js",
+  "notes": [
+    {
+      "type": "bullets",
+      "list": [
+        "Steps to create and serve an HTML page in Node.js:",
+        "Create a simple HTML file, e.g., 'home.html'.",
+        "Set up a Node.js HTTP server to serve this HTML file."
+      ]
+    }
+  ],
+  "examples": {
+    "title": "Serve Home HTML Page",
+    "Language": "javascript",
+    "code": "const http = require('http');\nconst fs = require('fs');\n\nconst server = http.createServer((req, res) => {\n   if (req.url === '/') {\n       fs.readFile('home.html', (err, data) => {\n           if (err) {\n               res.writeHead(500, { 'Content-Type': 'text/plain' });\n               res.end('Error loading page');\n           } else {\n               res.writeHead(200, { 'Content-Type': 'text/html' });\n               res.end(data);\n           }\n       });\n   }\n});\n\nserver.listen(5001, () => console.log('Server running at http://localhost:5001/'));"
+  }
+}
+ ]
+}

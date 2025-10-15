@@ -1,0 +1,741 @@
+{
+    "topic":"EXPRESSJS",
+    "concepts":[
+       {
+            "topicID": 1,
+            "head": "Express.js",
+            "notes": [
+                {
+                "type": "bullets",
+                "list": [
+                    "Express.js is a Node.js web application framework.",
+                    "It provides tools for building web applications and APIs.",
+                    "It offers a robust set of features to develop web and mobile applications.",
+                    "It is used to build single-page, multi-page, and hybrid web applications."
+                ]
+                },
+                {
+                "type": "subsection",
+                "subhead": "Installation of Express.js",
+                "points": [
+                    {
+                    "description": "Create a folder and open terminal/command prompt."
+                    },
+                    {
+                    "description": "Run `npm init -y` to initialize a Node.js project."
+                    },
+                    {
+                    "description": "Install Express using `npm install express`."
+                    },
+                    {
+                    "description": "Alternatively, install Express with nodemon using `npm install express nodemon`."
+                  }  
+                  ]
+                }
+            ],
+            "examples": {
+                "title": "Creating a Basic Express Server",
+                "Language": "javascript",
+                "code": "const express = require('express');\nconst app = express();\n\napp.get('/', (req, res) => {\n  res.send('Hello World!');\n});\n\napp.listen(3000, () => {\n  console.log('Server is running on http://localhost:3000');\n});\n\n// Run the app: node server.js"
+            }
+        },
+        {
+            "topicID":2,
+            "head":"API request methods",
+            "notes":[
+                {
+                    "type":"bullets",
+                    "list":[
+                        "GET: Retrieve data from the server.",
+                        "POST: Send data to the server to create a new resource.",
+                        "PUT: Update an existing resource on the server.",
+                        "DELETE: Remove a resource from the server."
+                ]
+                }
+            ]
+        },
+        {
+        "topicID": 3,
+        "head":"Routing",
+        "notes": [
+            {
+            "type": "bullets",
+            "list": [
+                "Routing is a mechanism defined and handled by the application’s endpoints (routes).",
+                "Routes determine how an application responds to a client request."
+            ]
+            },
+            {
+            "type": "numbers",
+            "list": [
+                "Defining Routes: using the app.METHOD() functions, where METHOD is an HTTP method such as get, post, put, delete, etc.",
+                "Route Handlers: handle requests to a route with access to the request (req), response (res), and next middleware function."
+            ]
+            },
+            {
+            "type": "subsection",
+            "subhead": "Basic Routing",
+            "points": [
+                { "description": "Routes are defined using methods like app.get(), app.post(), app.put(), app.patch(), app.delete()." }
+            ]
+            },
+            {
+                "examples": 
+                    {
+                    "title": "Basic Routing Example",
+                    "language": "javascript",
+                    "code": "const express = require('express');\nconst app = express();\n\napp.get('/', (req, res) => {\n   res.send('Hello, World!');\n});\n\napp.post('/submit', (req, res) => {\n   res.send('Form submitted');\n});\n\napp.put('/update/:id', (req, res) => {\n   res.send(`Update item with ID: ${req.params.id}`);\n});\n\napp.delete('/delete/:id', (req, res) => {\n   res.send(`Delete item with ID: ${req.params.id}`);\n});\n\napp.listen(3000, () => {\n   console.log('Server is running on port 3000');\n});"
+                    }
+            },
+            {
+                "examples":
+                    {
+                    "title": "Using app.all()",
+                    "language": "javascript",
+                    "code": "const express = require('express');\nconst app = express();\n\napp.all('/user', (req, res) => {\n   console.log('Request method:', req.method);\n   res.send('This is a user route with any HTTP method.');\n});\n\napp.listen(4000, () => {\n   console.log('Server running on port 4000');\n});"
+                    }
+               
+           },
+           {
+            "type": "subsection",
+            "subhead": "Route Parameters",
+            "points": [
+                { "description": "They are placeholders in the URL." },
+                { "description": "Defined using a colon (:) followed by the parameter name." },
+                { "description": "It can be used to capture values"},
+                { "description": "Accessed via req.params object." }
+            ]
+           },
+           {
+            "examples":
+                {
+                "title": "Route Parameters Example",
+                "language": "javascript",
+                "code": "const express = require('express');\nconst app = express();\n\napp.get('/user/:id', (req, res) => {\n   res.send(`User ID: ${req.params.id}`);\n});\n\napp.listen(3000, () => {\n   console.log('Server is running on port 3000');\n});"
+                }
+            }
+         ]
+       },
+       {
+            "topicID": 4,
+            "head":"Query strings",
+            "notes": [
+                {
+                "type": "bullets",
+                "list": [
+                    "Query strings are used to send data to the server as part of the URL.",
+                    "They are appended to the URL after a question mark (?).",
+                    "Multiple parameters are separated by an ampersand (&).",
+                    "Accessed via req.query object."
+                ]
+                },
+                {
+                    "examples":
+                        {
+                        "title": "Query Strings Example",
+                        "language": "javascript",
+                        "code": "const express = require('express');\nconst app = express();\n\napp.get('/search', (req, res) => {\n   const query = req.query.q;\n   res.send(`Search query: ${query}`);\n});\n\napp.listen(3000, () => {\n   console.log('Server is running on port 3000');\n});"
+                        }
+                }
+            ]
+       },
+       {
+        "topicID": 5,
+        "head": "Route Paths",
+        "title": "Express.js Route Paths",
+        "notes": [
+            {
+            "type": "numbers",
+            "list": [
+                "Route paths are divided into two types:",
+                "Static Paths",
+                "Pattern Paths"
+            ]
+            },
+            {
+            "type": "subsection",
+            "subhead": "Static Paths",
+            "points": [
+                { "description": "A static path matches exactly what’s in the URL." },
+                { "description": "They are commonly used for pages like Home, About, Contact, etc." },
+                { "description": "Example: '/about' will only match if the request URL is exactly '/about'." }
+            ]
+            },
+                        {
+                "examples": 
+                {
+                "title": "Static Path Example",
+                "language": "javascript",
+                "code": "const express = require('express');\nconst app = express();\n\napp.get('/about', (req, res) => {\n   res.send('This is the About Page');\n});\n\napp.get('/contact', (req, res) => {\n   res.send('This is the Contact Page');\n});\n\napp.listen(3000, () => {\n   console.log('Server is running on port 3000');\n});"
+                }
+            },
+            {
+            "type": "subsection",
+            "subhead": "Pattern Paths",
+            "points": [
+                { "description": "Pattern paths allow matching routes using strings or regular expressions." },
+                { "description": "Useful for handling dynamic routes such as user profiles, product IDs, etc." },
+                { "description": "They provide flexibility for complex URL structures." }
+            ]
+            },
+            {
+            "examples": 
+                    {
+                    "title": "Pattern Path: Digits Only",
+                    "language": "javascript",
+                    "code": "const express = require('express');\nconst app = express();\n\n// Matches '/user/1', '/user/123', etc. (digits only)\napp.get(/^\\/user\\/(\\d+)$/, (req, res) => {\n   const userId = req.params[0];\n   res.send(`User ID: ${userId}`);\n});\n\napp.listen(3001, () => {\n   console.log('Server running on port 3001');\n});"
+                    }
+        },
+        {
+                "examples":
+                    {
+                    "title": "Pattern Path: Repeated Characters",
+                    "language": "javascript",
+                    "code": "const express = require('express');\nconst app = express();\n\n// Matches '/abcd', '/abbcd', '/abbbbbcd', etc.\napp.get(/^\\/ab+cd$/, (req, res) => {\n   res.send('Pattern matched: ab+cd');\n});\n\napp.listen(3002, () => {\n   console.log('Server running on port 3002');\n});"
+                    }
+        },
+        {
+            "examples":
+                    {
+                    "title": "Pattern Path with Named Parameters",
+                    "language": "javascript",
+                    "code": "const express = require('express');\nconst app = express();\n\n// Matches '/product/123/books'\napp.get('/product/:id/:category', (req, res) => {\n   const { id, category } = req.params;\n   res.send(`Product ID: ${id}, Category: ${category}`);\n});\n\napp.listen(3003, () => {\n   console.log('Server running on port 3003');\n});"
+                     }
+            }
+          ]
+        },
+        {
+            "topicID": 6,
+            "head":"Route Handlers",
+            "notes":[
+                {
+                    "type":"bullets",
+                    "list":[
+                        "Route handlers are functions that handle requests to a specific route.",
+                        "They have access to the request (req), response (res), and next middleware function.",
+                        "They can send responses back to the client using res methods like res.send(), res.json(), res.render(), etc."
+                ]
+                },
+                {
+                    "examples":
+                        {
+                        "title": "Route Handlers Example",
+                        "language": "javascript",
+                        "code": "const express = require('express');\nconst app = express();\n\napp.get('/hello', (req, res) => {\n   res.send('Hello, World!');\n});\n\napp.post('/data', (req, res) => {\n   res.json({ message: 'Data received' });\n});\n\napp.listen(3000, () => {\n   console.log('Server is running on port 3000');\n});"
+                        }
+                }
+            ]
+        },
+        {
+        "topicID": 16,
+        "head": " Middlewares",
+        "notes": [
+            {
+            "type": "numbers",
+            "list": [
+                "Middleware route handlers are functions.",
+                "This middleware acts as a logger.",
+                "It will execute during the lifecycle of a request to handle a specific task.",
+                "Middleware functions are called in sequence.",
+                "It can be decided whether to pass control to the next middleware or terminate the response."
+            ]
+            },
+            {
+            "type": "subsection",
+            "subhead": "Tasks Middleware Can Perform",
+            "points": [
+                { "description": "Modifying the request objects" },
+                { "description": "Modifying the response objects" },
+                { "description": "Ending the request-response cycle" },
+                { "description": "Calling the next middleware function in the stack" }
+            ]
+            },
+            {
+            "type": "subsection",
+            "subhead": "Syntax of Middleware",
+            "points": [
+                { "description": "app.use([path], middlewareFunction);" },
+                { "tagName":"app:","description": " An instance of Express" },
+                { "tagName":"path (Optional):","description": " If not specified, middleware applies to all paths" },
+                { "tagName":"middlewareFunction:","description": " Defines the middleware behavior" }
+            ]
+            },
+            {
+                "examples":
+                    {
+                    "title": "Basic Middleware Function",
+                    "language": "javascript",
+                    "code": "const express = require('express');\nconst app = express();\n\n// Middleware function\napp.use((req, res, next) => {\n   console.log('Middleware executed');\n   next(); // Pass control to the next middleware\n});\n\n// Route\napp.get('/', (req, res) => {\n   res.send('Hello World!');\n});\n\napp.listen(3000, () => {\n   console.log('Server running on port 3000');\n});"
+                    }
+            },
+            {
+            "type": "bullets",
+            "list": [
+                "req: The request object",
+                "res: The response object",
+                "next: Executes the next middleware function in the stack. If not called, the request will not proceed further."
+            ]
+            }
+        ]
+        },
+        {
+            "topicID": 7,
+            "head":"Types of Middleware",
+            "notes":[
+                {
+                    "type":"bullets",
+                    "list":[
+                        "Application-level Middleware: Bound to an instance of the app object using app.use() or app.METHOD().",
+                        "Router-level Middleware: Bound to an instance of express.Router().",
+                        "Error-handling Middleware: Defined with four arguments (err, req, res, next). Used to handle errors.",
+                        "Built-in Middleware: Provided by Express (e.g., express.json(), express.urlencoded()).",
+                        "Third-party Middleware: Created by the community (e.g., body-parser, cookie-parser, morgan)."
+                ]
+                },
+                {
+                   "type":"subsection",
+                   "subhead":"Application-level Middleware",
+                   "points":[
+                    { "description": "Bound to an instance of the app object using app.use() or app.METHOD()." },
+                    { "description": "Can be applied globally or to specific routes." }
+                   ]
+                },
+                {
+                    "examples":{
+                    "title": "Application-level Middleware Example",
+                    "language": "javascript",
+                    "code": "const express = require('express');\nconst app = express();\n\n// Application-level middleware\napp.use((req, res, next) => {\n   console.log('Request URL:', req.originalUrl);\n   next();\n});\n\napp.get('/', (req, res) => {\n   res.send('Home Page');\n});\n\napp.listen(3000, () => {\n   console.log('Server running on port 3000');\n});"
+                    }
+                },
+                {
+                    "type":"subsection",
+                    "subhead":"Router-level Middleware",
+                    "points":[
+                     { "description": "Bound to an instance of express.Router()." },
+                     { "description": "Used to modularize routes and apply middleware to specific route groups." }
+                    ]
+                },
+                {
+                    "examples":{
+                    "title": "Router-level Middleware Example",
+                    "language": "javascript",
+                    "code": "const express = require('express');\nconst app = express();\nconst router = express.Router();\n\n// Router-level middleware\nrouter.use((req, res, next) => {\n   console.log('Router middleware executed');\n   next();\n});\n\nrouter.get('/info', (req, res) => {\n   res.send('Info Page');\n});\n\napp.use('/api', router);\n\napp.listen(3000, () => {\n   console.log('Server running on port 3000');\n});"
+                    }
+                },
+                {
+                    "type":"subsection",
+                    "subhead":"Grouped Routes Using express.Router",
+                    "points":[
+                        {
+                            "description":"In this approach, we define routes in a separate router instance and then mount it in the main application"
+                        }
+                    ]
+                },
+                {
+                    "examples":
+                        {
+                        "title": "Grouped Router Example",
+                        "language": "javascript",
+                        "code": "const express = require('express');\nconst router = express.Router();\n\n// Define routes inside the router\nrouter.get('/user', (req, res) => {\n   res.send('Get user');\n});\n\nrouter.post('/user', (req, res) => {\n   res.send('Create user');\n});\n\nrouter.put('/user', (req, res) => {\n   res.send('Update user');\n});\n\n// Mount the router in the main Express app\nconst app = express();\napp.use('/', router);\n\napp.listen(3000, () => console.log('Server running on port 3000'));"
+                        }
+                },
+                {
+                    "type":"subsection",
+                    "subhead":"chained route methods",
+                    "points":[
+                        {
+                            "description":"Instead of defining routes separately, we can chain multiple HTTP methods for a single route using router.route()."
+                        }
+                    ]
+                },
+                {
+                    "examples":
+                        {
+                        "title": "Chaining Route Methods",
+                        "language": "javascript",
+                        "code": "const express = require('express');\nconst router = express.Router();\n\nrouter.route('/user')\n .get((req, res) => res.send('Get user'))\n .post((req, res) => res.send('Create user'))\n .put((req, res) => res.send('Update user'));\n\n// Mount the router in the main Express app\nconst app = express();\napp.use('/', router);\n\napp.listen(3000, () => console.log('Server running on port 3000'));"
+                        }
+                }
+            ]
+        },
+        {
+            "topicID": 8,
+            "head":"Error-handling Middleware",
+            "notes":[
+                {
+                    "type":"bullets",
+                    "list":[
+                        "Error-handling middleware functions have four arguments: (err, req, res, next).",
+                        "They are used to catch and handle errors that occur in the application.",
+                        "Placed after all other app.use() and routes calls to ensure they catch errors from previous middleware/routes."
+                ]
+                },
+                {
+                    "examples":
+                        {
+                        "title": "Error-handling Middleware Example",
+                        "language": "javascript",
+                        "code": "const express = require('express');\nconst app = express();\n\n// Route that triggers an error\napp.get('/error', (req, res, next) => {\n   const err = new Error('Something went wrong!');\n   next(err); // Pass the error to the error-handling middleware\n});\n\n// Error-handling middleware\napp.use((err, req, res, next) => {\n   console.error(err.stack);\n   res.status(500).send('Internal Server Error');\n});\n\napp.listen(3000, () => {\n   console.log('Server is running on port 3000');\n});"
+                        }
+                }
+            ]
+        },
+            
+          {
+            "topicID": 9,
+            "head": "Built-in Middleware",
+            "notes": [
+                {
+                "type": "paragraph",
+                "content": "Express provides several built-in middleware functions that help handle common tasks like logging, parsing request bodies, handling errors, and more."
+                },
+                {
+                "type": "bullets",
+                "list": [
+                    "express.static()",
+                    "express.json()",
+                    "express.text()",
+                    "express.urlencoded()",
+                    "express.raw()"
+                ]
+                },
+                {
+                "type": "subsection",
+                "subhead": "express.static()",
+                "points": [
+                    {
+                    "description": "Serves static files such as images, CSS, JS files, fonts, and other assets."
+                    },
+                    {
+                    "description": "By default, files are served at the root (/)."
+                    },
+                    {
+                    "description": "You can serve files from multiple directories or under a custom virtual path."
+                    },
+                    {
+                       "description":"The express.static() middleware is used to serve static files." 
+                    }
+                ]
+                   },
+                {
+                    "examples": {
+                        "title": "Basic Usage",
+                        "language": "javascript",
+                        "code": "app.use(express.static('public'));\n// Access via http://localhost:3000/index.html"
+                    }
+                },
+                {
+                    "examples": {
+                        "title": "Serving Multiple Directories",
+                        "language": "javascript",
+                        "code": "app.use(express.static('public'));\napp.use(express.static('assets'));\n// Will look in assets if not found in public"
+                    }
+                },
+                {
+                    "examples": {
+                        "title": "Serving Under /static Path",
+                        "language": "javascript",
+                        "code": "app.use('/static', express.static('public'));\n// Access via http://localhost:3000/static/index.html"
+                    }
+                },
+                {
+                    "examples": {
+                        "title": "Restricting Access to Specific Files",
+                        "language": "javascript",
+                        "code": "app.use((req, res, next) => {\n if (req.url.startsWith('/static')) {\n   return res.status(403).send('Access Forbidden');\n }\n next();\n});"
+                    }
+                },
+                {
+                "type": "subsection",
+                "subhead": "express.json()",
+                "points": [
+                    {
+                    "description": "It is used to parse incoming JSON payloads in requests"
+                    },
+                    {
+                        "description":" It will make the data available in req.body."
+                    },
+                    {
+                        "description":" When a client sends a POST or PUT request with JSON data, the request body is not automatically parsed"
+                    },
+                    {
+                        "description":"It’s extracts the JSON data and converts it into a JavaScript object accessible via req.body."
+                    }
+                ]
+                },
+                {
+                    "examples": {
+                        "title": "Using express.json()",
+                        "language": "javascript",
+                        "code": "const express = require('express');\nconst app = express();\napp.use(express.json());\napp.post('/data', (req, res) => {\n console.log(req.body);\n res.send('JSON received successfully');\n});"
+                    }
+                },
+                {
+                "type": "subsection",
+                "subhead": "express.text()",
+                "points": [
+                    {
+                    "description": " It is used to parse incoming requests where the body contains plain text (text/plain content type)."
+                    },
+                    {
+                        "description":"It converts the text body into a string and makes it available in req.body"
+                    },
+                    {
+                        "description":"Postman -> Go to Body → Select raw → Set Content-Type to text/plain"
+                    }
+                 ]
+                },
+                {
+                    "examples": {
+                        "title": "Using express.text()",
+                        "language": "javascript",
+                        "code": "app.use(express.text());\napp.post('/text', (req, res) => {\n console.log('Received Text:', req.body);\n res.send(`Text: ${req.body}`);\n});"
+                    }
+                },
+                {
+                "type": "subsection",
+                "subhead": "express.urlencoded()",
+                "points": [
+                    {
+                    "description": " When a client submits a form (<form> element in HTML), the data is sent in a URL-encoded format (application/x-www-form-urlencoded)."
+                    },
+                    {
+                        "description":"express.urlencoded() parses the encoded data and converts it into a JavaScript object accessible via req.body."
+                    }
+                ]
+                },
+                {
+                    "examples": {
+                        "title": "Using express.urlencoded()",
+                        "language": "javascript",
+                        "code": "app.use(express.urlencoded({ extended: true }));\napp.post('/submit', (req, res) => {\n console.log(req.body);\n res.send('Form data received');\n});"
+                    }
+                },
+                {
+                    "examples": {
+                        "title": "HTML Form Example",
+                        "language": "html",
+                        "code": "<form action=\"http://localhost:5500/submit\" method=\"POST\">\n <input type=\"text\" name=\"name\"/>\n <button type=\"submit\">Submit</button>\n</form>"
+                    }
+                },
+                {
+                "type": "subsection",
+                "subhead": "express.raw()",
+                "points": [
+                    {
+                    "description": " It is used to parse raw request bodies into a buffer instead of converting them into a JavaScript object."
+                    },
+                    {
+                        "description":"It is useful when dealing with binary data such as file uploads, images, or raw text that should not be parsed automatically."
+                    },
+                    {
+                        "description":"Work with non-JSON, non-urlencoded data."
+                    }
+                ]
+                },
+                {
+                    "examples": {
+                        "title": "Using express.raw() for Image Uploads",
+                        "language": "javascript",
+                        "code": "const express = require('express');\nconst fs = require('fs');\nconst path = require('path');\nconst app = express();\n\napp.use(express.raw({ type: 'image/*', limit: '5mb' }));\n\napp.post('/upload', (req, res) => {\n const filename = `image-${Date.now()}.jpg`;\n const filepath = path.join(__dirname, 'uploads', filename);\n fs.writeFile(filepath, req.body, (err) => {\n   res.json({ message: 'Image uploaded successfully!' });\n });\n});"
+                    }
+                }
+                
+            ]
+         },
+         {
+            "topicID": 9,
+            "head": "EJS (Embedded JavaScript)",
+            "notes": [
+                {
+                "type": "paragraph",
+                "content": "EJS (Embedded JavaScript) is a templating engine for Node.js and Express.js. It allows embedding JavaScript into HTML and helps render dynamic HTML pages on the server."
+                },
+                {
+                "type": "bullets",
+                "list": [
+                    "Render dynamic HTML pages with embedded JavaScript logic.",
+                    "Reuse common UI components like headers and footers.",
+                    "No need for a front-end framework.",
+                    "Similar to HTML, with embedded JavaScript logic using <% %>."
+                ]
+                },
+                {
+                "type": "subsection",
+                "subhead": "Installation",
+                "points": [
+                    {
+                        "tagName":"Install EJS using npm:",
+                    "description": " npm install ejs"
+                    }
+                ]
+                },
+                {
+                "type": "subsection",
+                "subhead": "Creating a Simple EJS Application",
+                "points": [
+                    {
+                    "description": "1. Create a 'views' folder inside the project folder."
+                    },
+                    {
+                    "description": "2. Create 'home.ejs' file inside the views folder and add HTML content."
+                    },
+                    {
+                    "description": "3. Set up the Express server to use EJS as the view engine."
+                    }
+                ]},
+                    {
+                    "examples": {
+                        "title": "Express Server with EJS",
+                        "Language": "javascript",
+                        "code": "const express = require('express');\nconst app = express();\napp.set('view engine', 'ejs');\napp.get('/', (req, res) => {\n  res.render('home');\n});\napp.listen(3000, () => {\n  console.log('Server running on http://localhost:3000');\n});"
+                    }
+                    },
+                    {
+                    "examples": {
+                        "title": "home.ejs Example",
+                        "Language": "html",
+                        "code": "<h1>Welcome</h1>"
+                    }
+                    },
+                {
+                "type": "subsection",
+                "subhead": "Basic EJS Syntax",
+                "points": [
+                    {
+                    "description": "<%- value %> : Outputs raw HTML."
+                    }
+                ]
+                },
+                    {
+                    "examples": {
+                        "title": "Raw HTML Output",
+                        "Language": "html",
+                        "code": "<p><%- \"<strong>Welcome</strong>\" %></p>"
+                    }
+                    },
+                    {
+                        "type":"bullets",
+                        "list":[
+                             "<%# comment %> : Comment in EJS (not rendered in HTML).",
+                             "<% code %> : Executes JavaScript code like loops and conditions."
+                        ]
+                    },
+                    {
+                    "examples": {
+                        "title": "Loop Example",
+                        "Language": "html",
+                        "code": "<ul>\n  <% for(let i = 0; i < 5; i++) { %>\n    <li>Item <%= i + 1 %></li>\n  <% } %>\n</ul>"
+                    }
+                    },
+                    {
+                        "type":"bulleta",
+                        "list":[" <%= value %> : Outputs escaped HTML to prevent XSS."]
+                    },
+                    {
+                    "examples": {
+                        "title": "Passing Data to Template",
+                        "Language": "javascript",
+                        "code": "app.set('view engine', 'ejs');\napp.get('/', (req, res) => {\n  res.render('home', { name: 'Ram' });\n});"
+                    }
+                    },
+                    {
+                    "examples": {
+                        "title": "home.ejs with Data",
+                        "Language": "html",
+                        "code": "<h1>Hello <%= name %></h1>"
+                    }
+                    },
+                {
+                "type": "subsection",
+                "subhead": "Including Other Files",
+                "points": [
+                    {
+                    "description": "Include reusable components such as headers and footers using include syntax."
+                    }
+                ]
+               },
+                    {
+                    "examples": {
+                        "title": "Including Header and Footer",
+                        "Language": "html",
+                        "code": "<%- include('header') %>\n<p>Homepage!</p>\n<%- include('footer') %>"
+                    }
+                }
+            ]
+         },
+         {
+            "topicID": 12,
+            "head": "Displaying Dynamic Data from Express",
+            "title": "Render Dynamic Data using EJS",
+            "notes": [
+                {
+                "type": "paragraph",
+                "content": "You can pass dynamic data from the Express server to EJS templates. Data like strings, arrays, or objects can be rendered inside the HTML template."
+                },
+                {
+                "type": "bullets",
+                "list": [
+                    "Pass data as an object in res.render().",
+                    "Access data in the EJS template using <%= %> for escaped output or <%- %> for raw HTML.",
+                    "Use JavaScript logic like loops and conditions to display data dynamically."
+                ]
+                },
+                
+            {
+                "examples": 
+                {
+                "title": "Express Server Passing Dynamic Data",
+                "Language": "javascript",
+                "code": "const express = require('express');\nconst app = express();\napp.set('view engine', 'ejs');\napp.get('/', (req, res) => {\n  const data = {\n    name: 'Ram',\n    items: ['Item 1', 'Item 2', 'Item 3']\n  };\n  res.render('home', data);\n});\napp.listen(3000, () => {\n  console.log('Server running on http://localhost:3000');\n});"
+
+                }
+            },
+            {
+                "examples":
+                {
+                "title": "home.ejs Template Receiving Dynamic Data",
+                "Language": "ejs",
+                "code": "<h1>Hello <%= name %></h1>\n<ul>\n  <% items.forEach(item => { %>\n    <li><%= item %></li>\n  <% }) %>\n</ul>"
+                }
+            }
+                
+            ]
+         },
+         {
+            "topicID": 3,
+            "head": "Creating a Form in EJS and Handling Data in Express",
+            "title": "EJS Form Handling",
+            "notes": [
+                {
+                "type": "paragraph",
+                "content": "You can create HTML forms in EJS templates and handle the submitted data in Express using express.urlencoded middleware."
+                },
+            {
+                  "examples": 
+                {
+                "title": "Express Server Handling Form Data",
+                "Language": "javascript",
+                "code": "const express = require('express');\nconst app = express();\napp.set('view engine', 'ejs');\napp.use(express.urlencoded({ extended: true }));\n\napp.get('/', (req, res) => {\n    res.render('home');\n});\n\napp.post('/submit', (req, res) => {\n    const { name, email } = req.body;\n    res.render('success', { name, email });\n});\n\napp.listen(3000, () => console.log('Server running on http://localhost:3000'));"
+                }
+            },
+            {
+                "examples": 
+                    {
+                    "title": "home.ejs Template",
+                    "Language": "ejs",
+                    "code": "<form action='/submit' method='POST'>\n    <label for='name'>Name:</label>\n    <input type='text' id='name' name='name' required>\n\n    <label for='email'>Email:</label>\n    <input type='email' id='email' name='email' required>\n\n    <button type='submit'>Submit</button>\n</form>"
+                    }
+            },
+            {
+                "examples":
+                    {
+                    "title": "success.ejs Template",
+                    "Language": "ejs",
+                    "code": "<h2>Form Submitted Successfully!</h2>\n<p><strong>Name:</strong> <%= name %></p>\n<p><strong>Email:</strong> <%= email %></p>\n<a href='/'>Go Back</a>"
+                    }
+             }          
+          ]
+        }
+    ]
+}

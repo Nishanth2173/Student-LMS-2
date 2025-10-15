@@ -1,0 +1,1565 @@
+  {
+    "topic": "HTML",
+    "concepts": [
+      {
+        "topicID": 1,
+        "head": "HTML Tags",
+        "title": "HTML Tags and Types",
+        "notes": [
+          {
+            "type": "bullets",
+            "list": [
+              "Tags are the building blocks of HTML",
+              "Used to define elements within a document",
+              "Tags are enclosed in angle brackets < >",
+              "Tags provide instructions to web browsers on how to display that content"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": "Examples: <p>, <div>, <img>, <a>, <h1>, <ul>, etc."
+          },
+          {
+            "type": "subsection",
+            "subhead": "Types of Tags",
+            "points": [
+              {
+                "tagName": "Paired Tags (Non-Void)",
+                "description": "Have both an opening tag and a closing tag."
+              },
+              {
+                "tagName": "Nestable Tags",
+                "description": "Tags can be created within other tags."
+              },
+              {
+                "tagName": "Self-Closing Tags (Void)",
+                "description": "Combination of the opening and closing tag."
+              }
+            ]
+          }
+        ],
+        "examples": {
+          "title": "HTML Tag Examples",
+          "Language": "html",
+          "code": "<p>Welcome</p>\n<p><span>Welcome</span></p>\n<img src=\"user.jpg\" alt=\"User Avatar\" />"
+        }
+      },
+      {
+        "topicID": 2,
+        "head": "HTML Elements",
+        "notes": [
+          {
+            "type": "bullets",
+            "list": [
+              "An HTML element is a complete unit of content in an HTML document.",
+              "It consists of a start tag, content, and an end tag (for non-void elements).",
+              "Elements can contain text, other elements, or both.",
+              "Elements define the structure and layout of a web page."
+            ]
+          },
+          {
+            "examples":{
+              "title": "HTML Element Example",
+              "Language": "html",
+              "code": "<p>This is a paragraph element.</p>"
+            }
+          },
+          {
+            "type":"subsection",
+            "subhead":"Type of elements",
+            "listType":"bullets",
+            "points":[
+              {
+                "description":"Block-level Elements: Occupy the full width available, starting on a new line. Examples: <div>, <p>, <h1> to <h6>, <ul>, <ol>, <li>, <table>."
+              },
+              {
+                "description":"Inline Elements: Do not start on a new line and only take up as much width as necessary. Examples: <span>, <a>, <img>, <strong>, <em>."
+              }
+            ]
+          },
+          {
+            "type":"subsection",
+            "subhead":"Block level Elemnets",
+            "listType":"numbers",
+            "points":[
+              {
+                "description":"Block-level elements start on a new line and take up the full width available."
+              },
+              {
+                "description":"They are used to create larger sections of content, such as paragraphs, headings, lists, and divisions."
+              },
+              {
+                "description":"Common block-level elements include: <div>, <p>, <h1> to <h6>, <ul>, <ol>, <li>, <table>."
+              }
+            ]
+          },
+          {
+            "examples":{
+              "title": "HTML Block-level Elements Example",
+              "Language": "html",
+              "code": "<div>\n  <h1>Main Heading</h1>\n  <p>This is a paragraph inside a div.</p>\n  <ul>\n    <li>List Item 1</li>\n    <li>List Item 2</li>\n  </ul>\n</div>"
+            }
+          },
+          {
+            "type":"subsection",
+            "subhead":"Inline Elements",
+            "listType":"numbers",
+            "points":[
+              {
+                "description":"Inline elements do not start on a new line and only take up as much width as necessary."
+              },
+              {
+                "description":"They are used to style or format smaller parts of content within a block-level element, such as text or images."
+              },
+              {
+                "description":"Common inline elements include: <span>, <a>, <img>, <strong>, <em>."
+              }
+            ]
+          },
+          {
+            "examples":{
+              "title": "HTML Inline Elements Example",
+              "Language": "html",
+              "code": "<p>This is a paragraph with an <a href=\"#\">inline link</a> and an <strong>inline bold text</strong>.</p>\n<p>Here is an image: <img src=\"user.jpg\" alt=\"User Avatar\" /></p>"
+            }
+          },
+          {
+            "type":"subsection",
+            "subhead":"Difference between Block-level and Inline Elements",
+            "listType":"roman",
+            "points":[
+              {
+                "description":"Block-level elements start on a new line and take up the full width available, while inline elements do not start on a new line and only take up as much width as necessary."
+              },
+              {
+                "description":"Block-level elements are used to create larger sections of content, while inline elements are used to style or format smaller parts of content within a block-level element."
+              },
+              {
+                "description":"Examples of block-level elements include <div>, <p>, and <h1> to <h6>, while examples of inline elements include <span>, <a>, and <img>."
+              }
+            ]
+          }
+        ]  
+      },
+      {
+        "topicID": 3,
+        "head": "HTML Attributes",
+        "title": "HTML Attributes and Types",
+        "notes": [
+          {
+            "type": "bullets",
+            "list": [
+              "Attributes provide additional information about an element",
+              "They are always included in the opening tag of an element",
+              "Attributes consist of a name and a value, separated by an equals sign (=)",
+              "Attribute values are typically enclosed in double quotes (\" \")"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": "Example: <a href=\"https://www.example.com\">Visit Example</a>"
+          },
+          {
+            "type": "subsection",
+            "subhead": "Types of Attributes",
+            "listType":"numbers",
+            "points": [
+              {
+                "tagName": "Global Attributes",
+                "description": "Can be used on any HTML element. Example: id, class, style, title, data-*"
+              },
+              {
+                "tagName": "Event Attributes",
+                "description": "Define event handlers for elements. Example: onclick, onmouseover, onload"
+              },
+              {
+                "tagName": "Specific Attributes",
+                "description": "Unique to certain elements. Example: src for <img>, href for <a>, alt for <img>"
+              }
+            ]
+          },
+          {
+            "examples":{
+              "title": "HTML Attribute Examples",
+              "Language": "html",
+              "code": "<a href=\"https://www.example.com\" target=\"_blank\" title=\"Visit Example\">Visit Example</a>\n<img src=\"user.jpg\" alt=\"User Avatar\" width=\"100\" height=\"100\">"
+            }
+          },
+          {
+            "type":"paragraph",
+            "content":"In the example above, the <a> tag has three attributes: href, target, and title. The href attribute specifies the URL of the link, the target attribute specifies that the link should open in a new tab or window, and the title attribute provides additional information about the link when hovered over."
+          },
+          {
+            "type":"subsection",
+            "subhead":"Global Attributes",
+            "listType":"bullets",
+            "points":[
+              {
+                "tagName":"id",
+                "description":"Assigns a unique identifier to an element."
+              },
+              {
+                "tagName":"class",
+                "description":"Assigns one or more class names to an element for styling or scripting purposes."
+              },
+              {
+                "tagName":"style",
+                "description":"Allows inline CSS styles to be applied directly to an element."
+              },
+              {
+                "tagName":"title",
+                "description":"Provides additional information about an element, typically displayed as a tooltip when the user hovers over the element."
+              },
+              {
+                "tagName":"data-*",
+                "description":"Custom data attributes that can be used to store extra information on an element, accessible via JavaScript."
+              }
+            ]
+          },
+          {
+            "type":"subsection",
+            "subhead":"Event Attributes",
+            "listType":"bullets",
+            "points":[
+              {
+                "tagName":"onclick",
+                "description":" Specifies a JavaScript function to be executed when the element is clicked."
+              },
+              {
+                "tagName":"onmouseover",
+                "description":" Specifies a JavaScript function to be executed when the mouse pointer moves over the element."
+              },
+              {
+                "tagName":"onload",
+                "description":" Specifies a JavaScript function to be executed when the element has finished loading."
+              }
+            ]
+          },
+          {
+            "type":"subsection",
+            "subhead":"Specific Attributes",
+            "listType":"bullets",
+            "points":[
+              {
+                "tagName":"src",
+                "description":"Used in <img> and <script> tags to specify the source URL of an image or script file."
+              },
+              {
+                "tagName":"href",
+                "description":"Used in <a> and <link> tags to specify the destination URL of a link or the location of an external resource like a stylesheet."
+              },
+              {
+                "tagName":"alt",
+                "description":"Used in <img> tags to provide alternative text for an image, which is displayed if the image cannot be loaded or for screen readers."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicID": 4,
+        "head": "Basic HTML Structure",
+        "title": "Basic Structure of an HTML Document",
+        "notes": [
+          {
+            "type": "bullets",
+            "list": [
+              "HTML documents have a standard structure that includes several key elements.",
+              "The <!DOCTYPE html> declaration defines the document type and version of HTML.",
+              "The <html> element is the root element that contains all other elements in the document.",
+              "The <head> element contains meta-information about the document, such as its title, character set, and links to external resources like CSS files.",
+              "The <body> element contains the actual content of the document that is displayed to users, including text, images, links, and other media."
+            ]
+          },
+          {
+            "examples":{
+              "title": "Basic HTML Structure Example",
+              "Language": "html",
+              "code": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Document Title</title>\n </head>\n<body>\n  <h1>Hello, World!</h1>\n  <p>This is a basic HTML document structure.</p>\n</body>\n</html>"
+            }
+          },
+          {
+            "type":"subsection",
+            "subhead":"<!DOCTYPE html> ",
+            "listType":"numbers",
+            "points":[
+              {
+                "description":"The <!DOCTYPE html> declaration is placed at the very beginning of an HTML document."
+              },
+              {
+                "description":"It informs the web browser about the version of HTML being used, ensuring proper rendering of the content."
+              },
+              {
+                "description":"In modern web development, <!DOCTYPE html> is used to specify HTML5, the latest version of HTML."
+              }
+            ]
+          },
+          {
+            "type":"subsection",
+            "subhead":"<html> Element",
+            "listType":"numbers",
+            "points":[
+              {
+                "description":"The <html> element is the root element of an HTML document."
+              },
+              {
+                "description":"It wraps all other elements in the document, including the <head> and <body> sections."
+              },
+              {
+                "description":"The lang attribute can be added to the <html> tag to specify the language of the document (e.g., lang=\"en\" for English)."
+              }
+            ]
+          },
+          {
+            "type":"subsection",
+            "subhead":"<head> Element",
+            "listType":"numbers",
+            "points":[
+              {
+                "description":"The <head> element contains meta-information about the HTML document."
+              },
+              {
+                "description":"Common elements within the <head> include <title>, <meta>, <link>, and <style>."
+              },
+              {
+                "description":"The <title> element defines the title of the document, which appears in the browser tab."
+              },
+              {
+                "description":"The <meta> tags provide metadata such as character set (e.g., UTF-8), viewport settings for responsive design, and author information."
+              },
+              {
+                "description":"The <link> element is used to link external resources like CSS stylesheets."
+              }
+            ]
+          },
+          {
+            "type":"subsection",
+            "subhead":"<body> Element",
+            "listType":"numbers",
+            "points":[
+              {
+                "description":"The <body> element contains all the content that is displayed to users on the web page."
+              },
+              {
+                "description":"This includes text, images, links, videos, forms, and other multimedia elements."
+              },
+              {
+                "description":"Content within the <body> is structured using various HTML tags to create headings, paragraphs, lists, tables, and more."
+              }
+            ]
+          },
+          {
+            "type":"subsection",
+            "subhead":"<meta> Tags",
+            "listType":"numbers",
+            "points":[
+              {
+                "description":"<meta> tags provide metadata about the HTML document."
+              },
+              {
+                "description":"Common uses of <meta> tags include specifying the character set (e.g., UTF-8), setting the viewport for responsive design, and providing keywords for search engines."
+              },
+              {
+                "description":"<meta> tags are placed within the <head> section of the HTML document."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicID": 5,
+        "head":"HTML Favicon",
+        "notes":[
+          {
+            "type":"bullets",
+            "list":[
+              "A favicon (short for 'favorite icon') is a small icon associated with a website or web page.",
+              "It is typically displayed in the browser's address bar, tab, bookmark list, and other places where the website is referenced.",
+              "Favicons help users quickly identify and recognize a website, enhancing the overall user experience.",
+              "They are usually 16x16 pixels or 32x32 pixels in size and can be in various formats such as .ico, .png, .gif, or .svg."
+            ]
+          },
+          {
+            "type":"paragraph",
+            "content":"To add a favicon to your HTML document, you need to include a <link> element within the <head> section of your HTML code. The <link> element should have the rel attribute set to 'icon' and the href attribute pointing to the location of your favicon file."
+          }
+        ],
+        "examples":{
+          "title": "HTML Favicon Example",
+          "Language": "html",
+          "code": "<head>\n  <link rel=\"icon\" href=\"path/to/favicon.ico\" type=\"image/x-icon\">\n  <link rel=\"shortcut icon\" href=\"path/to/favicon.ico\" type=\"image/x-icon\">\n</head>"
+        }
+      },
+      {
+        "topicID":6,
+        "head":"HTML Path",
+        "notes":[
+          {
+            "type":"roman",
+            "list":[
+              "In HTML, a path is a string that specifies the location of a file or resource within a website's directory structure.",
+              "Paths are used in various HTML elements, such as <a>, <img>, <link>, and <script>, to reference external files like images, stylesheets, scripts, and other web pages.",
+              "There are two main types of paths: absolute paths and relative paths.",
+              "Absolute paths provide the complete URL to a resource, starting from the root of the website (e.g., https://www.example.com/images/photo.jpg).",
+              "Relative paths specify the location of a resource in relation to the current document's location (e.g., images/photo.jpg or ../images/photo.jpg)."
+            ]
+          },
+          {
+              "type":"subsection",
+              "subhead":"Absolute Path",
+              "listType":"numbers",
+              "points":[
+                {
+                  "description":"Specifies the full URL of a resource, including protocol (http:// or https://), domain name, and file path."
+                },
+                {
+                  "description":"Useful for referencing resources on other servers or ensuring a resource is always accessed from a specific URL."
+                },
+                {
+                  "description":"Starts with a protocol (http:// or https://)."
+                }
+              ]
+          },
+          {
+            "examples":{
+              "title": "HTML Absolute Path Example",
+              "Language": "html",
+              "code": "<a href=\"https://www.example.com/images/avatar.jpg\">Absolute Path</a>"
+            }
+          },
+          {
+            "type":"subsection",
+            "subhead":"Relative Path",
+            "listType":"numbers",
+            "points":[
+              {
+                "description":"Specifies the location of a resource relative to the current document's location."
+              },
+              {
+                "description":"Does not include the protocol or domain name."
+              },
+              {
+                "description":"Can be used for resources within the same website, making it easier to move files without breaking links."
+              },
+              {
+                "description":"Types of relative paths include:\n- Same Directory: file.html\n- Subdirectory: folder/file.html\n- Parent Directory: ../file.html"
+              }
+            ]
+          },
+          {
+            "examples":{
+              "title": "HTML Relative Path Examples",
+              "Language": "html",
+              "code": "<a href=\"images/avatar.jpg\">Relative Path</a>\n<a href=\"/images/avatar.jpg\">Relative Path</a>"
+            }
+
+          }
+        ]
+      },
+      {
+        "topicID":7,
+        "head":"HTML Text",
+        "notes":[
+          {
+            "type":"paragraph",
+            "content":"If you do not use any HTML tags and simply place plain text inside an HTML file, the browser will still render it, but it will treat the text as unformatted and display it directly in the browser window."
+          },
+          {
+          "type":"subsection",
+          "subhead":"How Browsers Handle Plain Text in HTML",
+          "listType":"numbers",
+          "points":[
+            {
+              "description":"HTML is not compiled — it is parsed and rendered by the browser. The browser's HTML parser interprets the code and displays the structure and content accordingly."
+            },
+            {
+              "description":"When plain text is found directly in the <body> (outside of any HTML tags), the browser will still render it, but it is not considered valid structured HTML."
+            },
+            {
+              "description":"Displays it in a normal block flow, with no styling (no bold, no paragraphs, no line breaks unless explicitly added)."
+            },
+            {
+              "description":"Ignores extra whitespace (multiple spaces, tabs, or line breaks are collapsed into a single space)."
+            }
+            ]
+          }
+        ]
+      },
+      {
+        "topicID":8,
+        "head":"HTML Comments",
+        "notes":[
+          {
+            "type":"paragraph",
+            "content":"It is used to leave notes or explanations in the code that will not be displayed in the browser. They are helpful for:"
+          },
+          {
+
+            "type":"bullets",
+            "list":[
+              "Comments in HTML are used to leave notes or explanations within the code that are not displayed in the browser.",
+              "They are useful for documenting the code, making it easier to understand for yourself and others who may work on the code in the future.",
+              "Comments can also be used to temporarily disable parts of the code during development or debugging."
+            ]
+          },
+          {
+            "type":"paragraph",
+            "content":"In HTML, comments are created using the <!-- and --> tags. Any text placed between these tags will be treated as a comment and will not be rendered by the browser."
+          }
+        ],
+        "examples":{
+          "title": "HTML Comment Example",
+          "Language": "html",
+          "code": "<!-- This is a comment in HTML -->\n<p>This paragraph is visible.</p>\n<!-- <p>This paragraph is commented out and will not be displayed.</p> -->"
+        }
+      },
+      {
+        "topicID":9,
+        "head":"paragraph & preformatted text",
+        "notes":[
+          {
+            "type":"paragraph",
+            "content":"The <p> tag in HTML is used to define a paragraph. It is a block-level element that typically contains text content and is used to structure and organize the content of a web page."
+          },
+          {
+            "type":"bullets",
+            "list":[
+              "The <p> tag automatically adds some space (margin) before and after the paragraph, which helps to separate it from other elements on the page.",
+              "It is important to use the <p> tag to ensure that text content is properly formatted and readable.",
+              "The <p> tag can contain other inline elements, such as <a>, <strong>, <em>, and <span>, but it cannot contain block-level elements like <div> or other <p> tags."
+            ]
+          },   
+          {
+            "examples":{
+           "title": "HTML Paragraph Example",
+           "Language": "html",
+           "code": "<p>This is a paragraph of text in HTML.</p>\n<p>This is another paragraph, demonstrating the use of the &lt;p&gt; tag.</p>"
+           }
+          },   
+          {
+          "type":"subsection",
+          "subhead":"<Pre> preformatted text",
+          "listType":"numbers",
+          "points":[
+            {
+              "description":"The <pre> tag in HTML is used to define preformatted text. It is a block-level element that preserves both spaces and line breaks, displaying the text exactly as it is written in the HTML code."
+            },
+            {
+              "description":"Text within a <pre> element is typically displayed in a monospaced (fixed-width) font, which helps to maintain the alignment of the text."
+            },
+            {
+              "description":"The <pre> tag is useful for displaying code snippets, ASCII art, or any other content where the exact formatting (including whitespace) is important."
+            }
+          ]
+         },
+         {
+           "examples":{
+            "title": "HTML Preformatted Text Example",
+            "Language": "html",
+            "code": "<pre>\n  This is preformatted text.\n    It preserves spaces and line breaks.\n  Useful for code snippets:\n  function hello() {\n    console.log('Hello, World!');\n  }\n</pre>"
+             } 
+         },
+         {
+          "type":"subsection",
+          "subhead":"Differences between the <p> and <pre> tags",
+          "listType":"roman",
+          "points":[
+            {
+              "description":"Both are block elements used to display text, but they handle whitespace and formatting differently."
+            },
+            {
+              "description":"The <p> tag is used for regular paragraphs of text, while the <pre> tag is used for preformatted text that requires specific spacing and line breaks."
+            },
+            {
+              "description":"Text within a <p> tag is displayed in a proportional font, while text within a <pre> tag is displayed in a monospaced font."
+            },
+            {
+              "description":"The <p> tag automatically adds margin before and after the paragraph, while the <pre> tag does not add any additional spacing."
+            }
+          ]
+        },
+        {
+          "type":"paragraph",
+          "content":"By using the style=\"color: blue;\" attribute, we are instructing the browser to apply a blue color to the text inside the <p> element."
+        },
+        {
+          "examples":{
+           "title": "HTML Paragraph with Style Example",
+           "Language": "html",
+           "code": "<p style=\"color: blue;\">This paragraph is styled with blue text.</p>"
+           }
+        },
+        {
+          "type":"subsection",
+          "subhead":"<br> Break Tag",
+          "listType":"numbers",
+          "points":[
+            {
+              "description":"The <br> tag in HTML is used to insert a line break within text content. It is an empty (self-closing) tag, meaning it does not have a closing tag."
+            },
+            {
+              "description":"When the browser encounters a <br> tag, it breaks the current line and continues the text on the next line."
+            },
+            {
+              "description":"The <br> tag is commonly used within paragraphs or other text elements when you want to create a new line without starting a new paragraph."
+            }
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Break Tag Example",
+           "Language": "html",
+           "code": "<p>This is the first line.<br>This is the second line after a line break.</p>"
+           }
+        } 
+       ]
+      },
+      {
+      "topicID": 10,
+      "head": "HTML Entities and Elements",
+      "title": "HTML Entities and Common HTML Elements",
+      "notes": [
+        {
+          "type": "subsection",
+          "subhead": "HTML Entities",
+          "points": [
+            {
+              "description": "HTML entities are special characters or symbols used in HTML, represented by predefined codes to ensure proper rendering in web browsers."
+            },
+            {
+              "tagName":"Syntax:",
+              "description": "Begin with an ampersand (&) and end with a semicolon (;)."
+            },
+            {
+              "description": "Purpose: Avoid issues with character encoding."
+            },
+            {
+              "description": "Represent reserved characters (e.g., <, >, &) that otherwise interfere with HTML syntax."
+            },
+            {
+              "description": "Display special characters not easily typed on a keyboard, such as ©, ¥, é."
+            }
+          ]
+        },
+        {
+          "type": "subsection",
+          "subhead": "Reserved Characters",
+          "points": [
+            {
+              "description": "< for &lt;"
+            },
+            {
+              "description": "> for &gt;"
+            }
+          ]
+        },
+        {
+          "type": "subsection",
+          "subhead": "Non-Printable Characters",
+          "points": [
+            {
+              "tagName":"Non-breaking space:",
+              "description": " &nbsp;"
+            },
+            {
+              "tagName":"Ampersand:",
+              "description": "&amp;"
+            }
+          ]
+        },
+        {
+          "type": "subsection",
+          "subhead": "Special Symbols",
+          "points": [
+            { 
+              "tagName":"Euro currency:",
+              "description": "&euro;"
+            },
+            {
+              "tagName":"Copyright symbol:",
+              "description": " &copy;"
+            },
+            {
+              "tagName":"Registered trademark:",
+              "description": " &reg;"
+            }
+          ]
+        },
+        {
+          "type": "subsection",
+          "subhead": "<div>",
+          "points": [
+            {
+              "description": "<div> is a block-level element that takes up the full width of its container."
+            },
+            {
+              "description": "Use <div> for structural purposes, like dividing the webpage into sections or containers."
+            },
+            {
+              "description": "<div> is used for larger content sections (like a container for text, images, or other elements)."
+            }
+          ]
+        },
+        {
+          "type": "subsection",
+          "subhead": "<span>",
+          "points": [
+            {
+              "description": "<span> is an inline element that only takes up as much space as its content."
+            },
+            {
+              "description": "Use <span> for styling smaller parts of content or text, like applying different styles to words within a sentence."
+            },
+            {
+              "description": "<span> is used for styles and text formatting."
+            }
+          ]
+        },
+        {
+          "type": "subsection",
+          "subhead": "<strong> vs <b>",
+          "points": [
+            {
+              "description": "Both <strong> and <b> make text bold, but <strong> adds semantic importance while <b> does not."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicID":11,
+      "head":"Sematic Elements",
+      "notes":[
+        {
+          "type":"paragraph",
+          "content":"Semantic HTML elements clearly describe their meaning in a human- and machine-readable way. These elements not only help with the structure and organization of web content but also improve accessibility and SEO (Search Engine Optimization)."
+        },
+        {
+          "type":"subsection",
+          "subhead":"Common Semantic Elements",
+          "listType":"bullets",
+          "points":[
+            {
+              "description":"<header>: Represents introductory content or a set of navigational links."
+            },
+            {
+              "description":"<nav>: Defines a section of navigation links."
+            },
+            {
+              "description":"<main>: Specifies the main content of a document."
+            },
+            {
+              "description":"<article>: Represents a self-contained piece of content, such as a blog post or news article."
+            },
+            {
+              "description":"<section>: Defines a thematic grouping of content, typically with a heading."
+            },
+            {
+              "description":"<aside>: Contains content that is tangentially related to the main content, like sidebars or pull quotes."
+            },
+            {
+              "description":"<footer>: Represents the footer for its nearest sectioning content or sectioning root element."
+            },
+            {
+              "description":"Headings Tags  <h1> <h2> <h3> <h4> <h5> <h6>"
+            },
+            {
+              "description":"Quotations, Q,  Citations (<blockquote><q><cite> tags)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicID":12,
+      "head":"Lists",
+      "notes":[
+        {
+          "type":"subsection",
+          "subhead":"Types of Lists",
+          "listType":"bullets",
+          "points":[
+            {
+              "description":"Ordered List (<ol>): Used for lists where the order of items matters. Items are typically numbered."
+            },
+            {
+              "description":"Unordered List (<ul>): Used for lists where the order of items does not matter. Items are typically marked with bullets."
+            },
+            {
+              "description":"Definition List (<dl>): Used for pairs of terms and descriptions. Each term is defined by a description."
+            }
+          ]
+        },
+        {
+          "type":"subsection",
+          "subhead":"Ordered List ",
+          "listType":"bullets",
+          "points":[
+            {
+              "description":"The <ol> tag is used to create an ordered list, where each item is numbered."
+            },
+            {
+              "description":"Each item in the list is defined using the <li> (list item) tag."
+            },
+            {
+              "description":"By default, the list items are numbered starting from 1, but you can customize the numbering style using the type attribute (e.g., type=\"A\" for uppercase letters, type=\"a\" for lowercase letters, type=\"I\" for uppercase Roman numerals, type=\"i\" for lowercase Roman numerals)."
+            }
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Ordered List Example",
+           "Language": "html",
+           "code": "<ol>\n  <li>First item</li>\n  <li>Second item</li>\n  <li>Third item</li>\n</ol>"
+           }
+        },
+        {
+          "type":"subsection",
+          "subhead":"Unordered List",
+          "listType":"bullets",
+          "points":[
+            {
+              "description":"The <ul> tag is used to create an unordered list, where each item is marked with a bullet point."
+            },
+            {
+              "description":"Each item in the list is defined using the <li> (list item) tag."
+            },
+            {
+              "description":"By default, the list items are marked with solid black circles (bullets), but you can customize the bullet style using CSS."
+            }
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Unordered List Example",
+           "Language": "html",
+           "code": "<ul>\n  <li>First item</li>\n  <li>Second item</li>\n  <li>Third item</li>\n</ul>"
+           }
+        },
+        {
+          "type":"subsection",
+          "subhead":"Definition List", 
+          "listType":"bullets",
+          "points":[
+            {
+              "description":"The <dl> tag is used to create a definition list, which consists of pairs of terms and their corresponding definitions."
+            },
+            {
+              "description":"Each term is defined using the <dt> (definition term) tag, and each definition is provided using the <dd> (definition description) tag."
+            },
+            {
+              "description":"Definition lists are useful for glossaries, FAQs, or any situation where you want to present terms along with their explanations."
+            }
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Definition List Example",
+           "Language": "html",
+           "code": "<dl>\n  <dt>HTML</dt>\n  <dd>HyperText Markup Language</dd>\n  <dt>CSS</dt>\n  <dd>Cascading Style Sheets</dd>\n  <dt>JS</dt>\n  <dd>JavaScript</dd>\n</dl>"
+           }
+        }
+      ]
+    },
+    {
+      "topicID":13,
+      "head":"Sup & sub",
+      "title":"Superscript in HTML",
+      "notes":[
+        {
+          "type":"paragraph",
+          "content":"The <sup> tag in HTML is used to define superscript text, which is text that appears slightly above the normal line of text. Superscript is commonly used for mathematical exponents, footnotes, and other notations."
+        },
+        {
+          "type":"bullets",
+          "list":[
+            "The <sup> tag is an inline element, meaning it does not start on a new line and only takes up as much width as necessary.",
+            "Text within the <sup> tag is typically displayed in a smaller font size compared to the surrounding text.",
+            "Superscript text is often used in scientific and mathematical contexts to represent powers or exponents (e.g., x² for x squared).",
+            "It can also be used for footnotes or references in documents."
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Superscript Example",
+           "Language": "html",
+           "code": "<p>This is an example of superscript: x<sup>2</sup> (x squared).</p>\n<p>Here is a footnote reference: This is a statement.<sup>1</sup></p>"
+           }
+        },
+        {
+          "type":"subsection",
+          "subhead":"Subscript in HTML",
+          "listType":"bullets",
+          "points":[
+            {
+              "description":"The <sub> tag in HTML is used to define subscript text, which is text that appears slightly below the normal line of text."
+            },
+            {
+              "description":"Subscript is commonly used in chemical formulas, mathematical expressions, and other notations."
+            },
+            {
+              "description":"The <sub> tag is an inline element, meaning it does not start on a new line and only takes up as much width as necessary."
+            },
+            {
+              "description":"Text within the <sub> tag is typically displayed in a smaller font size compared to the surrounding text."
+            }
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Subscript Example",
+           "Language": "html",
+           "code": "<p>This is an example of subscript: H<sub>2</sub>O (water).</p>\n<p>In mathematical expressions, you might see something like: a<sub>i</sub> (the i-th element of a sequence).</p>"
+          }
+        }
+      ]
+    },
+    {
+      "topicID":14,
+      "head":"Link & Anchor Tag",
+      "title":"HTML Links",
+      "notes":[
+        {
+          "type":"paragraph",
+          "content":"In HTML, links are created using the <a> (anchor) tag. The <a> tag is used to define hyperlinks, which allow users to navigate from one webpage to another or to different sections within the same page."
+        },
+        {
+          "type":"bullets",
+          "list":[
+            "The href attribute specifies the destination URL of the link.",
+            "The text or content between the opening <a> and closing </a> tags is what users will click on to follow the link.",
+            "Links can point to external websites, internal pages within the same website, email addresses, or specific sections of a page using anchor links."
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Link Example",
+           "Language": "html",
+           "code": "<a href=\"https://www.w3schools.com\">Visit W3Schools.com!</a>"
+          }
+        },
+        {
+          "type":"subsection",
+          "subhead":"Link Tag",
+          "listType":"bullets",
+          "points":[
+            {
+              "description":"The <link> tag defines the relationship between the current document and an external resource."
+            },
+            {
+              "description":"The <link> tag is most often used to link to external style sheets or to add a favicon to your website."
+            },
+            {
+              "description":"The <link> element is an empty element, it contains attributes only."
+            }
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Link Tag Example",
+           "Language": "html",
+           "code": "<head>\n  <link rel=\"stylesheet\" href=\"styles.css\">\n  <link rel=\"icon\" href=\"favicon.ico\" type=\"image/x-icon\">\n</head>"
+          }
+        },
+        {
+          "type":"subsection",
+          "subhead":"Anchor Tag",
+          "listType":"bullets",
+          "points":[
+            {
+              "description":"Anchor links allow users to jump to specific sections within the same webpage."
+            },
+            {
+              "description":"To create an anchor link, you need to use the id attribute on the target element and reference that id in the href attribute of the <a> tag."
+            }
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Tag Link Example",
+           "Language": "html",
+           "code": "<h2 id=\"section1\">Section 1</h2>\n<p>This is Section 1.</p>\n<a href=\"#section1\">Go to Section 1</a>"
+          }
+        },
+        {
+          "type":"subsection",
+          "subhead":"Email Links",
+          "listType":"bullets",
+          "points":[
+            {
+              "description":"You can create a link that opens the user's default email client to send an email by using the mailto: scheme in the href attribute."
+            }
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Email Link Example",
+           "Language": "html",
+           "code": "<a href=\"mailto:grrek@gmnail.com \">Send Email</a>"
+        }
+      }
+      ]
+    },
+    {
+      "topicID":15,
+      "head":"HTML Tables",
+      "notes":[
+        {
+          "type":"paragraph",
+          "content":"The <table> tag in HTML is used to create a table, which is a structured way to display data in rows and columns. Tables are commonly used for organizing information, such as schedules, pricing lists, or any other tabular data."
+        },
+        {
+          "type":"bullets",
+          "list":[
+            "The <table> element contains several child elements that define the structure of the table, including <tr> (table row), <th> (table header), and <td> (table data).",
+            "The <tr> tag is used to define a row in the table.",
+            "The <th> tag is used to define a header cell in the table, which is typically displayed in bold and centered by default.",
+            "The <td> tag is used to define a standard data cell in the table.",
+            "You can also use additional tags like <thead>, <tbody>, and <tfoot> to group different sections of the table for better organization and styling."
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Table Example",
+           "Language": "html",
+           "code": "<table border=\"1\">\n  <tr>\n    <th>Header 1</th>\n    <th>Header 2</th>\n    <th>Header 3</th>\n  </tr>\n  <tr>\n    <td>Data 1</td>\n    <td>Data 2</td>\n    <td>Data 3</td>\n  </tr>\n  <tr>\n    <td>Data 4</td>\n    <td>Data 5</td>\n    <td>Data 6</td>\n  </tr>\n</table>"
+          }
+        },
+        {
+          "type":"subsection",
+          "subhead":"Table Attributes",
+          "listType":"numbers",
+          "points":[
+            {
+              "tagName":"border:",
+              "description":" Specifies the width of the border around the table and its cells."
+            },
+            {
+              "tagName":"cellpadding:",
+              "description":" Defines the space between the cell content and its border."
+            },
+            {
+              "tagName":"cellspacing:",
+              "description":" Sets the space between individual table cells."
+            },
+            {
+              "tagName":"width:",
+              "description":" Sets the width of the table (can be in pixels or percentage)."
+            },
+            {
+              "tagName":"height:",
+              "description":" Sets the height of the table (can be in pixels or percentage)."
+            }
+          ]
+        },
+        {
+          "type":"subsection",
+          "subhead":"Table Sections",
+          "listType":"numbers",
+          "points":[
+            {
+              "tagName":"<thead>:",
+              "description":" Groups the header content in a table."
+            },
+            {
+              "tagName":"<tbody>:",
+              "description":" Groups the main body content in a table."
+            },
+            {
+              "tagName":"<tfoot>:",
+              "description":" Groups the footer content in a table."
+            }
+          ]
+        },
+        {
+          "type":"paragraph",
+          "content":"Using these sections helps with styling and accessibility, as screen readers can better interpret the structure of the table."
+        },
+        {
+          "type":"subsection",
+          "subhead":"Merging Cells",
+          "listType":"bullets",
+          "points":[
+            {
+              "description":"You can merge cells in a table using the colspan and rowspan attributes."
+            },
+            {
+              "description":"The colspan attribute allows a cell to span multiple columns."
+            },
+            {
+              "description":"The rowspan attribute allows a cell to span multiple rows."
+            }
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Table with Merged Cells Example",
+           "Language": "html",
+           "code": "<table border=\"1\">\n  <tr>\n    <th>Header 1</th>\n    <th colspan=\"2\">Header 2 (spans 2 columns)</th>\n  </tr>\n  <tr>\n    <td rowspan=\"2\">Data 1 (spans 2 rows)</td>\n    <td>Data 2</td>\n    <td>Data 3</td>\n  </tr>\n  <tr>\n    <td>Data 4</td>\n    <td>Data 5</td>\n  </tr>\n</table>"
+          }
+        }
+      ]
+    },
+    {
+      "topicID": 16,
+      "head": "HTML Forms",
+      "title": "Introduction to Forms",
+      "notes": [
+        {
+          "type": "paragraph",
+          "content": "Form is used to collect user input and send it to a server for processing."
+        },
+        {
+          "type": "subsection",
+          "subhead": "Form Elements",
+          "points": [
+            {
+              "tagName":"Form:",
+              "description": " The <form> element defines the form and contains all the form elements."
+            },
+            {
+              "tagName":"Form Controls:",
+              "description": " These are the input fields or controls where users can enter data."
+            },
+            {
+              "tagName":"Submit Button:",
+              "description": "The <input type='submit'> element is used to submit the form data to the server."
+            }
+          ]
+        },
+        {
+          "examples": {
+            "title": "Basic Form Example",
+            "Language": "html",
+            "code": "<form>\n   <input type=\"text\" name=\"fname\" value=\"John\">\n   <input type=\"text\" name=\"lname\" value=\"Son\">\n   <input type=\"submit\" value=\"Submit\">\n</form>"
+          }
+        },
+        {
+          "type": "subsection",
+          "subhead": "Additional Form Elements",
+          "points": [
+            {
+              "tagName":"<form>:",
+              "description": " Defines an interactive form that collects user input and submits it to a server for processing."
+            },
+            {
+              "tagName":"<fieldset>:",
+              "description": " Groups related form elements together, providing visual and semantic grouping."
+            },
+            {
+              "tagName":"<legend>:",
+              "description": " Provides a caption for a <fieldset> element, describing its purpose."
+            },
+            {
+              "tagName":"<button>:",
+              "description": " Creates a clickable button that can trigger an action."
+            },
+            {
+              "tagName":"<label>:",
+              "description": " Associates a label with a form control, improving accessibility and usability."
+            }
+          ]
+        },
+        {
+          "examples": {
+            "title": "Sample Form with Different Inputs",
+            "Language": "html",
+            "code": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title> Sample Form </title>\n</head>\n<body>\n\n    <h1>Sample Form</h1>\n    <form action=\"/submit\" method=\"POST\">\n        <!-- Text input -->\n        <label for=\"name\">Name:</label>\n        <input type=\"text\" id=\"name\" name=\"name\" required>\n        <br><br>\n\n        <!-- Email input -->\n        <label for=\"email\">Email:</label>\n        <input type=\"email\" id=\"email\" name=\"email\" required>\n        <br><br>\n\n        <!-- Password input -->\n        <label for=\"password\">Password:</label>\n        <input type=\"password\" id=\"password\" name=\"password\" required>\n        <br><br>\n\n        <!-- Select dropdown -->\n        <label for=\"country\">Country:</label>\n        <select id=\"country\" name=\"country\">\n            <option value=\"us\">United States</option>\n            <option value=\"uk\">United Kingdom</option>\n            <option value=\"ca\">Canada</option>\n            <option value=\"au\">Australia</option>\n        </select>\n        <br><br>\n\n        <!-- Radio buttons -->\n        <p>Gender:</p>\n        <input type=\"radio\" id=\"male\" name=\"gender\" value=\"male\">\n        <label for=\"male\">Male</label><br>\n        <input type=\"radio\" id=\"female\" name=\"gender\" value=\"female\">\n        <label for=\"female\">Female</label><br><br>\n\n        <!-- Checkbox -->\n        <input type=\"checkbox\" id=\"subscribe\" name=\"subscribe\" value=\"newsletter\">\n        <label for=\"subscribe\">Subscribe to newsletter</label>\n        <br><br>\n\n        <!-- Text area -->\n        <label for=\"comments\">Comments:</label><br>\n        <textarea id=\"comments\" name=\"comments\" rows=\"4\" cols=\"50\"></textarea>\n        <br><br>\n\n        <!-- Submit button -->\n        <input type=\"submit\" value=\"Submit\">\n    </form>\n\n</body>\n</html>"
+          }
+        },
+        {
+          "type": "subsection",
+          "subhead": "Common <input> Attributes",
+          "points": [
+            {
+              "tagName":"type:",
+              "description": "type: Specifies the type of input. Each type configures the input field to accept data in a specific format."
+            },
+            {
+              "tagName":"name:",
+              "description": "name: The name attribute identifies the input in the form data that gets submitted."
+            },
+            {
+              "tagName":"value:",
+              "description": " Defines the initial value of the input field."
+            },
+            {
+              "tagName":"placeholder:",
+              "description": " Provides a hint or expected type of data in the input field."
+            },
+            {
+              "tagName":"required:",
+              "description": " A boolean attribute that indicates whether a field must be filled out before submitting the form."
+            },
+            {
+              "tagName":"disabled:",
+              "description": " Disables the input field, making it uneditable and unclickable."
+            }
+          ]
+        },
+        {
+          "type": "subsection",
+          "subhead": "Commonly Used Input Types",
+          "points": [
+            {
+              "description": "Button, Checkbox, Color, Date, Datetime-local, Email, File, Hidden, Image, Month, Number"
+            },
+            {
+              "description": "Password, Radio, Range, Reset, Search, Submit, Tel, Text, Time, Url, Week"
+            },
+            {
+              "description": "Other elements: Required, textarea, Select / Dropdown, Datalist, Fieldset"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicID":17,
+      "head":"Image Tag",
+      "notes":[
+        {
+          "type":"paragraph",
+          "content":"The <img> tag in HTML is used to embed images in a webpage. It is an empty (self-closing) tag, meaning it does not have a closing tag. The <img> tag requires the src attribute, which specifies the path to the image file, and the alt attribute, which provides alternative text for the image if it cannot be displayed."
+        },
+        {
+          "type":"bullets",
+          "list":[
+            "The src attribute can contain a relative or absolute URL to the image file.",
+            "The alt attribute is important for accessibility, as it helps screen readers describe the image to visually impaired users.",
+            "You can also use additional attributes like width and height to specify the dimensions of the image."
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Image Tag Example",
+           "Language": "html",
+           "code": "<img src=\"path/to/image.jpg\" alt=\"Description of the image\" width=\"600\" height=\"400\">"
+          }
+        },
+        {
+          "type":"subsection",
+          "subhead":"Attributes",
+          "listType":"numbers",
+          "points":[
+            {
+              "tagName":"src:",
+              "description":" Specifies the path to the image file (required)."
+            },
+            {
+              "tagName":"alt:",
+              "description":" Provides alternative text for the image (required for accessibility)."
+            },
+            {
+              "tagName":"width:",
+              "description":"Sets the width of the image in pixels or as a percentage."
+            },
+            {
+              "tagName":"height:",
+              "description":"Sets the height of the image in pixels or as a percentage."
+            },
+            {
+              "tagName":"title:",
+              "description":"Adds a tooltip that appears when the user hovers over the image."
+            }
+          ]
+
+        }  
+      ]
+    },
+    {
+      "topicID":18,
+      "head":"Multimedia Elements",
+      "notes":[
+        {
+          "type":"paragraph",
+          "content":"The <audio> and <video> tags in HTML are used to embed audio and video content in a webpage, respectively. These tags provide a way to include multimedia elements directly within the HTML code, allowing users to play audio and video files without needing external plugins."
+        },
+        {
+          "type":"subsection",
+          "subhead":"<audio> Tag",
+          "listType":"bullets",
+          "points":[
+            {
+              "description":"The <audio> tag is used to embed sound content in a webpage."
+            },
+            {
+              "description":"It supports multiple audio formats, including MP3, WAV, and OGG."
+            },
+            {
+              "description":"You can include multiple <source> elements within the <audio> tag to provide different audio formats for better browser compatibility."
+            },
+            {
+              "description":"The controls attribute adds playback controls (play, pause, volume) to the audio player."
+            }
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Audio Tag Example",
+           "Language": "html",
+           "code": "<audio controls>\n  <source src=\"path/to/audio.mp3\" type=\"audio/mpeg\">\n  <source src=\"path/to/audio.ogg\" type=\"audio/ogg\">\n  Your browser does not support the audio element.\n</audio>"
+          }
+        },
+        {
+          "type":"subsection",
+          "subhead":"<video> Tag",
+          "listType":"bullets",
+          "points":[
+            {
+              "description":"The <video> tag is used to embed video content in a webpage."
+            },
+            {
+              "description":"It supports multiple video formats, including MP4, WebM, and OGG."
+            },
+            {
+              "description":"You can include multiple <source> elements within the <video> tag to provide different video formats for better browser compatibility."
+            },
+            {
+              "description":"The controls attribute adds playback controls (play, pause, volume, fullscreen) to the video player."
+            },
+            {
+              "description":"You can also use attributes like width and height to specify the dimensions of the video player."
+            }
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Video Tag Example",
+           "Language": "html",
+            "code": "<video width=\"640\" height=\"360\" controls>\n  <source src=\"path/to/video.mp4\" type=\"video/mp4\">\n  <source src=\"path/to/video.webm\" type=\"video/webm\">\n  Your browser does not support the video element.\n</video>"
+          }
+        },
+        {
+          "type":"subsection",
+          "subhead":"Track tag",
+          "listType":"bullets",
+          "points":[
+            {
+              "description":"The <track> tag is used to specify text tracks for media elements like <video> and <audio>."
+            },
+            {
+              "description":"It is commonly used to provide subtitles, captions, or descriptions for the media content."
+            },
+            {
+              "description":"The <track> tag is placed inside the <video> or <audio> element and requires attributes like kind, src, srclang, and label."
+            }
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Track Tag Example",
+           "Language": "html",
+           "code": "<video width=\"640\" height=\"360\" controls>\n  <source src=\"path/to/video.mp4\" type=\"video/mp4\">\n  <track kind=\"subtitles\" src=\"path/to/subtitles_en.vtt\" srclang=\"en\" label=\"English\">\n  <track kind=\"subtitles\" src=\"path/to/subtitles_es.vtt\" srclang=\"es\" label=\"Spanish\">\n  Your browser does not support the video element.\n</video>"
+          }
+        }
+      ]
+    },
+    {
+      "topicID":19,
+      "head":"Graphics & Animation Elements",
+      "notes":[
+        {
+          "type":"paragraph",
+          "content":"    The <canvas> tag in HTML is used to create a drawable area on a webpage, which can be used for rendering graphics, animations, and other visual content using JavaScript. The <canvas> element provides a space where you can draw shapes, images, text, and more, making it a powerful tool for creating dynamic and interactive graphics."
+        },
+        {
+          "type":"bullets",
+          "list":[
+            "The <canvas> element is an empty container that requires JavaScript to draw graphics.",
+            "You can specify the width and height of the canvas using the width and height attributes.",
+            "The canvas uses a 2D rendering context (getContext('2d')) to draw shapes, text, images, and other graphics.",
+            "You can create animations by repeatedly updating the canvas content using JavaScript."
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Canvas Tag Example",
+           "Language": "html",
+           "code": "<canvas id=\"myCanvas\" width=\"400\" height=\"200\" style=\"border:1px solid #000000;\">\n  Your browser does not support the canvas element.\n</canvas>\n\n<script>\n  var canvas = document.getElementById('myCanvas');\n  var ctx = canvas.getContext('2d');\n  ctx.fillStyle = '#FF0000';\n  ctx.fillRect(20, 20, 150, 100);\n</script>"
+          }
+        },
+        {
+          "type":"subsection",
+          "subhead":"Common Canvas Methods",
+          "listType":"numbers",
+          "points":[
+            {
+              "tagName":"fillRect(x, y, width, height):",
+              "description":" Draws a filled rectangle at the specified (x, y) coordinates with the given width and height."
+            },
+            {
+              "tagName":"strokeRect(x, y, width, height):",
+              "description":" Draws the outline of a rectangle at the specified (x, y) coordinates with the given width and height."
+            },
+            {
+              "tagName":"clearRect(x, y, width, height):",
+              "description":" Clears the specified rectangular area by making it fully transparent."
+            },
+            {
+              "tagName":"beginPath():",
+              "description":" Starts a new path for drawing shapes."
+            },
+            {
+              "tagName":"moveTo(x, y):",
+              "description":" Moves the starting point of a new sub-path to the (x, y) coordinates."
+            },
+            {
+              "tagName":"lineTo(x, y):",
+              "description":" Adds a straight line to the current path from the current point to the (x, y) coordinates."
+            },
+            {
+              "tagName":"arc(x, y, radius, startAngle, endAngle, anticlockwise):",
+              "description":" Creates an arc/curve (used to create circles or parts of circles) with the specified parameters."
+            },
+            {
+              "tagName":"fill():",
+              "description":" Fills the current or given path with the current fill style."
+            },
+            {
+              "tagName":"stroke():",
+              "description":" Strokes (outlines) the current or given path with the current stroke style."
+            }
+          ]
+        },
+        {
+          "type":"subsection",
+          "subhead":"SVG",
+          "listType":"bullets",
+          "points":[
+            {
+              "description":"SVG (Scalable Vector Graphics) is an XML-based markup language for describing two-dimensional vector graphics."
+            },
+            {
+              "description":"SVG images can be created and edited with any text editor, as well as with drawing software."
+            },
+            {
+              "description":"SVG graphics are scalable, meaning they can be resized without losing quality, making them ideal for responsive web design."
+            },
+            {
+              "description":"You can embed SVG directly in HTML using the <svg> tag or link to an external SVG file using the <img> tag or CSS background-image property."
+            }
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML SVG Example",
+           "Language": "html",
+           "code": "<svg width=\"100\" height=\"100\">\n  <circle cx=\"50\" cy=\"50\" r=\"40\" stroke=\"black\" stroke-width=\"3\" fill=\"red\" />\n</svg>"
+          }
+        }
+      ]
+    },
+    {
+      "topicID":20,
+      "head":"HTML'5 API's",
+      "notes":[
+        {
+          "type":"paragraph",
+          "content":"HTML5 introduced several new APIs (Application Programming Interfaces) that enhance the capabilities of web applications. These APIs allow developers to create more interactive and dynamic web experiences. Here are some of the most commonly used HTML5 APIs:"
+        },
+        {
+          "type":"subsection",
+          "subhead":"Common HTML5 APIs",
+          "listType":"bullets",
+          "points":[
+            {
+              "tagName":"Canvas API:",
+              "description":"Allows for dynamic, scriptable rendering of 2D shapes and bitmap images."
+            },
+            {
+              "tagName":"Web Storage API:",
+              "description":"Provides a way to store data locally within the user's browser, using localStorage and sessionStorage."
+            },
+            {
+              "tagName":"Geolocation API:",
+              "description":"Enables web applications to access the geographical location of the user."
+            },
+            {
+              "tagName":"Web Workers API:",
+              "description":"Allows for background scripts to run in parallel with the main page, improving performance for complex tasks."
+            },
+            {
+              "tagName":"File API:",
+              "description":"Provides a way to read and manipulate files on the user's local file system."
+            },
+            {
+              "tagName":"Drag and Drop API:",
+              "description":"Enables drag-and-drop functionality for elements within a webpage."
+            },
+            {
+              "tagName":"WebSocket API:",
+              "description":"Facilitates real-time communication between the client and server over a single, long-lived connection."
+            },
+            {
+              "tagName":"Media Capture and Streams API:",
+              "description":"Allows web applications to access media input devices like cameras and microphones."
+            },
+            {
+              "tagName":"History API:",
+              "description":"Provides methods to manipulate the browser history, allowing for single-page applications to change the URL without reloading the page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicID":21,
+      "head":"Iframe Tag",
+      "notes":[
+        {
+          "type":"paragraph",
+          "content":"The <iframe> tag in HTML is used to embed another HTML document within the current document. It creates an inline frame that can display content from a different source, such as another webpage, a video, or a map. The <iframe> element is commonly used for embedding external content like YouTube videos, Google Maps, or other web pages."
+        },
+        {
+          "type":"bullets",
+          "list":[
+            "The src attribute specifies the URL of the document to be embedded.",
+            "You can set the width and height of the iframe using the width and height attributes.",
+            "The frameborder attribute can be used to specify whether the iframe should have a border (0 for no border, 1 for a border).",
+            "The allowfullscreen attribute enables fullscreen mode for embedded videos.",
+            "The sandbox attribute adds extra restrictions to the content within the iframe for security purposes."
+          ]
+        },
+        {
+          "examples":{
+           "title": "HTML Iframe Tag Example",
+           "Language": "html",
+           "code": "<iframe src=\"https://www.example.com\" width=\"600\" height=\"400\" frameborder=\"0\" allowfullscreen></iframe>"
+          }
+        },
+        {
+          "type":"subsection",
+          "subhead":"Attributes",
+          "listType":"numbers",
+          "points":[
+            {
+              "tagName":"src:",
+              "description":" Specifies the URL of the document to be embedded (required)."
+            },
+            {
+              "tagName":"width:",
+              "description":" Sets the width of the iframe in pixels or as a percentage."
+            },
+            {
+              "tagName":"height:",
+              "description":" Sets the height of the iframe in pixels or as a percentage."
+            },
+            {
+              "tagName":"frameborder:",
+              "description":" Specifies whether the iframe should have a border (0 for no border, 1 for a border)."
+            },
+            {
+              "tagName":"allowfullscreen:",
+              "description":" Enables fullscreen mode for embedded videos."
+            },
+            {
+              "tagName":"sandbox:",
+              "description":" Adds extra restrictions to the content within the iframe for security purposes."
+            }
+          ]
+        }  
+      ]
+    }
+  ]
+}
